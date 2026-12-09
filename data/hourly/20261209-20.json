@@ -1,0 +1,3943 @@
+{
+ "updated": "2026-12-10 04:38",
+ "updated_iso": "2026-12-10T04:38:01+08:00",
+ "boards": [
+  {
+   "id": "weibo",
+   "name": "微博热搜",
+   "sub": "实时",
+   "region": "cn",
+   "home": "https://s.weibo.com/top/summary",
+   "unit": "",
+   "items": [
+    {
+     "t": "闻到这8种气味请立刻离开",
+     "u": "https://s.weibo.com/weibo?q=%E9%97%BB%E5%88%B0%E8%BF%998%E7%A7%8D%E6%B0%94%E5%91%B3%E8%AF%B7%E7%AB%8B%E5%88%BB%E7%A6%BB%E5%BC%80",
+     "n": 239979,
+     "d": "热"
+    },
+    {
+     "t": "钟鸿森 Faker",
+     "u": "https://s.weibo.com/weibo?q=%E9%92%9F%E9%B8%BF%E6%A3%AE%20Faker",
+     "n": 180368,
+     "d": "热"
+    },
+    {
+     "t": "航展现场93岁老兵向运20b郑重敬礼",
+     "u": "https://s.weibo.com/weibo?q=%23%E8%88%AA%E5%B1%95%E7%8E%B0%E5%9C%BA93%E5%B2%81%E8%80%81%E5%85%B5%E5%90%91%E8%BF%9020b%E9%83%91%E9%87%8D%E6%95%AC%E7%A4%BC%23",
+     "n": 115769,
+     "d": ""
+    },
+    {
+     "t": "papi酱年度过日子好物尽在京东金榜",
+     "u": "https://s.weibo.com/weibo?q=papi%E9%85%B1%E5%B9%B4%E5%BA%A6%E8%BF%87%E6%97%A5%E5%AD%90%E5%A5%BD%E7%89%A9%E5%B0%BD%E5%9C%A8%E4%BA%AC%E4%B8%9C%E9%87%91%E6%A6%9C",
+     "n": 90940,
+     "d": ""
+    },
+    {
+     "t": "美国12月利率决议",
+     "u": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD12%E6%9C%88%E5%88%A9%E7%8E%87%E5%86%B3%E8%AE%AE",
+     "n": 83099,
+     "d": ""
+    },
+    {
+     "t": "云初令首日热度超逐玉",
+     "u": "https://s.weibo.com/weibo?q=%23%E4%BA%91%E5%88%9D%E4%BB%A4%E9%A6%96%E6%97%A5%E7%83%AD%E5%BA%A6%E8%B6%85%E9%80%90%E7%8E%89%23",
+     "n": 67931,
+     "d": ""
+    },
+    {
+     "t": "小罗伯特唐尼发了和刘思慕互动",
+     "u": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%BD%97%E4%BC%AF%E7%89%B9%E5%94%90%E5%B0%BC%E5%8F%91%E4%BA%86%E5%92%8C%E5%88%98%E6%80%9D%E6%85%95%E4%BA%92%E5%8A%A8",
+     "n": 66298,
+     "d": "热"
+    },
+    {
+     "t": "吉利银河M8限时先享价16.98万起",
+     "u": "https://s.weibo.com/weibo?q=%E5%90%89%E5%88%A9%E9%93%B6%E6%B2%B3M8%E9%99%90%E6%97%B6%E5%85%88%E4%BA%AB%E4%BB%B716.98%E4%B8%87%E8%B5%B7",
+     "n": 66072,
+     "d": ""
+    },
+    {
+     "t": "刘亦菲三次发声全是逆风局",
+     "u": "https://s.weibo.com/weibo?q=%23%E5%88%98%E4%BA%A6%E8%8F%B2%E4%B8%89%E6%AC%A1%E5%8F%91%E5%A3%B0%E5%85%A8%E6%98%AF%E9%80%86%E9%A3%8E%E5%B1%80%23",
+     "n": 64032,
+     "d": "热"
+    },
+    {
+     "t": "孙颖莎 香港总决赛",
+     "u": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%20%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B",
+     "n": 56137,
+     "d": "新"
+    },
+    {
+     "t": "宁艺卓回怼韩国网友",
+     "u": "https://s.weibo.com/weibo?q=%23%E5%AE%81%E8%89%BA%E5%8D%93%E5%9B%9E%E6%80%BC%E9%9F%A9%E5%9B%BD%E7%BD%91%E5%8F%8B%23",
+     "n": 55545,
+     "d": ""
+    },
+    {
+     "t": "33说不是所有人都是Faker",
+     "u": "https://s.weibo.com/weibo?q=%2333%E8%AF%B4%E4%B8%8D%E6%98%AF%E6%89%80%E6%9C%89%E4%BA%BA%E9%83%BD%E6%98%AFFaker%23",
+     "n": 54362,
+     "d": ""
+    },
+    {
+     "t": "好莱坞对梁杰财遇害集体冷漠",
+     "u": "https://s.weibo.com/weibo?q=%E5%A5%BD%E8%8E%B1%E5%9D%9E%E5%AF%B9%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E5%AE%B3%E9%9B%86%E4%BD%93%E5%86%B7%E6%BC%A0",
+     "n": 52736,
+     "d": "热"
+    },
+    {
+     "t": "梁杰财的妻子没在广东",
+     "u": "https://s.weibo.com/weibo?q=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E7%9A%84%E5%A6%BB%E5%AD%90%E6%B2%A1%E5%9C%A8%E5%B9%BF%E4%B8%9C%23",
+     "n": 50793,
+     "d": "热"
+    },
+    {
+     "t": "Suk说别管我是跟伞兵说的",
+     "u": "https://s.weibo.com/weibo?q=%23Suk%E8%AF%B4%E5%88%AB%E7%AE%A1%E6%88%91%E6%98%AF%E8%B7%9F%E4%BC%9E%E5%85%B5%E8%AF%B4%E7%9A%84%23",
+     "n": 49466,
+     "d": ""
+    },
+    {
+     "t": "被捅77刀女工儿子不相信妈妈去世",
+     "u": "https://s.weibo.com/weibo?q=%23%E8%A2%AB%E6%8D%8577%E5%88%80%E5%A5%B3%E5%B7%A5%E5%84%BF%E5%AD%90%E4%B8%8D%E7%9B%B8%E4%BF%A1%E5%A6%88%E5%A6%88%E5%8E%BB%E4%B8%96%23",
+     "n": 48576,
+     "d": ""
+    },
+    {
+     "t": "后会友期丢掉第一的原因",
+     "u": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E4%B8%A2%E6%8E%89%E7%AC%AC%E4%B8%80%E7%9A%84%E5%8E%9F%E5%9B%A0%23",
+     "n": 46079,
+     "d": ""
+    },
+    {
+     "t": "自由点行李箱标白小纯同款",
+     "u": "https://s.weibo.com/weibo?q=%23%E8%87%AA%E7%94%B1%E7%82%B9%E8%A1%8C%E6%9D%8E%E7%AE%B1%E6%A0%87%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%90%8C%E6%AC%BE%23",
+     "n": 44442,
+     "d": ""
+    },
+    {
+     "t": "字节办公椅闲鱼炒到350",
+     "u": "https://s.weibo.com/weibo?q=%23%E5%AD%97%E8%8A%82%E5%8A%9E%E5%85%AC%E6%A4%85%E9%97%B2%E9%B1%BC%E7%82%92%E5%88%B0350%23",
+     "n": 40651,
+     "d": ""
+    },
+    {
+     "t": "刘亦菲用自己好莱坞前程去撑一个立场",
+     "u": "https://s.weibo.com/weibo?q=%23%E5%88%98%E4%BA%A6%E8%8F%B2%E7%94%A8%E8%87%AA%E5%B7%B1%E5%A5%BD%E8%8E%B1%E5%9D%9E%E5%89%8D%E7%A8%8B%E5%8E%BB%E6%92%91%E4%B8%80%E4%B8%AA%E7%AB%8B%E5%9C%BA%23",
+     "n": 37303,
+     "d": ""
+    },
+    {
+     "t": "印度人凌晨排队办中国签证",
+     "u": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%BA%A6%E4%BA%BA%E5%87%8C%E6%99%A8%E6%8E%92%E9%98%9F%E5%8A%9E%E4%B8%AD%E5%9B%BD%E7%AD%BE%E8%AF%81",
+     "n": 36495,
+     "d": ""
+    },
+    {
+     "t": "离职沟通会上手机突然恢复出厂设置",
+     "u": "https://s.weibo.com/weibo?q=%23%E7%A6%BB%E8%81%8C%E6%B2%9F%E9%80%9A%E4%BC%9A%E4%B8%8A%E6%89%8B%E6%9C%BA%E7%AA%81%E7%84%B6%E6%81%A2%E5%A4%8D%E5%87%BA%E5%8E%82%E8%AE%BE%E7%BD%AE%23",
+     "n": 36486,
+     "d": ""
+    },
+    {
+     "t": "孙颖莎 王楚钦",
+     "u": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%20%E7%8E%8B%E6%A5%9A%E9%92%A6",
+     "n": 36424,
+     "d": "新"
+    },
+    {
+     "t": "2026KPL冬季转会期",
+     "u": "https://s.weibo.com/weibo?q=2026KPL%E5%86%AC%E5%AD%A3%E8%BD%AC%E4%BC%9A%E6%9C%9F",
+     "n": 36373,
+     "d": ""
+    },
+    {
+     "t": "亿万富翁继承人嫌保姆点龙虾沙拉",
+     "u": "https://s.weibo.com/weibo?q=%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E7%BB%A7%E6%89%BF%E4%BA%BA%E5%AB%8C%E4%BF%9D%E5%A7%86%E7%82%B9%E9%BE%99%E8%99%BE%E6%B2%99%E6%8B%89",
+     "n": 36264,
+     "d": ""
+    },
+    {
+     "t": "suk说白小纯青稚没要他站队",
+     "u": "https://s.weibo.com/weibo?q=%23suk%E8%AF%B4%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E6%B2%A1%E8%A6%81%E4%BB%96%E7%AB%99%E9%98%9F%23",
+     "n": 36195,
+     "d": ""
+    },
+    {
+     "t": "伞兵专门去网吧和suk打游戏",
+     "u": "https://s.weibo.com/weibo?q=%23%E4%BC%9E%E5%85%B5%E4%B8%93%E9%97%A8%E5%8E%BB%E7%BD%91%E5%90%A7%E5%92%8Csuk%E6%89%93%E6%B8%B8%E6%88%8F%23",
+     "n": 36187,
+     "d": ""
+    },
+    {
+     "t": "suk直播",
+     "u": "https://s.weibo.com/weibo?q=%23suk%E7%9B%B4%E6%92%AD%23",
+     "n": 36135,
+     "d": ""
+    },
+    {
+     "t": "杨有林受贿22.14亿余元",
+     "u": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E6%9C%89%E6%9E%97%E5%8F%97%E8%B4%BF22.14%E4%BA%BF%E4%BD%99%E5%85%83%23",
+     "n": 35890,
+     "d": ""
+    },
+    {
+     "t": "33点评Faker",
+     "u": "https://s.weibo.com/weibo?q=33%E7%82%B9%E8%AF%84Faker",
+     "n": 32559,
+     "d": ""
+    },
+    {
+     "t": "梁杰财家属募款最新目标1210万美元",
+     "u": "https://s.weibo.com/weibo?q=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%AE%B6%E5%B1%9E%E5%8B%9F%E6%AC%BE%E6%9C%80%E6%96%B0%E7%9B%AE%E6%A0%871210%E4%B8%87%E7%BE%8E%E5%85%83%23",
+     "n": 32198,
+     "d": ""
+    },
+    {
+     "t": "杨有林被执行死刑",
+     "u": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E6%9C%89%E6%9E%97%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91%23",
+     "n": 32192,
+     "d": ""
+    },
+    {
+     "t": "终于懂为啥有人那么爱妈妈了",
+     "u": "https://s.weibo.com/weibo?q=%E7%BB%88%E4%BA%8E%E6%87%82%E4%B8%BA%E5%95%A5%E6%9C%89%E4%BA%BA%E9%82%A3%E4%B9%88%E7%88%B1%E5%A6%88%E5%A6%88%E4%BA%86",
+     "n": 32097,
+     "d": ""
+    },
+    {
+     "t": "王楚钦孙颖莎晋级混双四强",
+     "u": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E%E6%99%8B%E7%BA%A7%E6%B7%B7%E5%8F%8C%E5%9B%9B%E5%BC%BA",
+     "n": 32009,
+     "d": "新"
+    },
+    {
+     "t": "云初令拍出了虞书欣的人生镜头",
+     "u": "https://s.weibo.com/weibo?q=%23%E4%BA%91%E5%88%9D%E4%BB%A4%E6%8B%8D%E5%87%BA%E4%BA%86%E8%99%9E%E4%B9%A6%E6%AC%A3%E7%9A%84%E4%BA%BA%E7%94%9F%E9%95%9C%E5%A4%B4%23",
+     "n": 31978,
+     "d": "新"
+    },
+    {
+     "t": "美主持人怒怼议员别管凶手想啥",
+     "u": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%80%92%E6%80%BC%E8%AE%AE%E5%91%98%E5%88%AB%E7%AE%A1%E5%87%B6%E6%89%8B%E6%83%B3%E5%95%A5%23",
+     "n": 31910,
+     "d": "新"
+    },
+    {
+     "t": "suk直播最佳损友",
+     "u": "https://s.weibo.com/weibo?q=%23suk%E7%9B%B4%E6%92%AD%E6%9C%80%E4%BD%B3%E6%8D%9F%E5%8F%8B%23",
+     "n": 31780,
+     "d": ""
+    },
+    {
+     "t": "WorkBuddy删完一天工作",
+     "u": "https://s.weibo.com/weibo?q=WorkBuddy%E5%88%A0%E5%AE%8C%E4%B8%80%E5%A4%A9%E5%B7%A5%E4%BD%9C",
+     "n": 30865,
+     "d": ""
+    },
+    {
+     "t": "林一王牌对王牌",
+     "u": "https://s.weibo.com/weibo?q=%E6%9E%97%E4%B8%80%E7%8E%8B%E7%89%8C%E5%AF%B9%E7%8E%8B%E7%89%8C",
+     "n": 27917,
+     "d": ""
+    },
+    {
+     "t": "云初令 短剧感",
+     "u": "https://s.weibo.com/weibo?q=%E4%BA%91%E5%88%9D%E4%BB%A4%20%E7%9F%AD%E5%89%A7%E6%84%9F",
+     "n": 27832,
+     "d": ""
+    },
+    {
+     "t": "美联储点阵图2027加息几次",
+     "u": "https://s.weibo.com/weibo?q=%E7%BE%8E%E8%81%94%E5%82%A8%E7%82%B9%E9%98%B5%E5%9B%BE2027%E5%8A%A0%E6%81%AF%E5%87%A0%E6%AC%A1",
+     "n": 27375,
+     "d": "新"
+    },
+    {
+     "t": "韩网热议宁艺卓为遇害厨师发声",
+     "u": "https://s.weibo.com/weibo?q=%23%E9%9F%A9%E7%BD%91%E7%83%AD%E8%AE%AE%E5%AE%81%E8%89%BA%E5%8D%93%E4%B8%BA%E9%81%87%E5%AE%B3%E5%8E%A8%E5%B8%88%E5%8F%91%E5%A3%B0%23",
+     "n": 27247,
+     "d": ""
+    },
+    {
+     "t": "自助烤肉蘸料糊成高脂水泥",
+     "u": "https://s.weibo.com/weibo?q=%E8%87%AA%E5%8A%A9%E7%83%A4%E8%82%89%E8%98%B8%E6%96%99%E7%B3%8A%E6%88%90%E9%AB%98%E8%84%82%E6%B0%B4%E6%B3%A5",
+     "n": 26139,
+     "d": ""
+    },
+    {
+     "t": "徐明浩悼念梁杰财",
+     "u": "https://s.weibo.com/weibo?q=%23%E5%BE%90%E6%98%8E%E6%B5%A9%E6%82%BC%E5%BF%B5%E6%A2%81%E6%9D%B0%E8%B4%A2%23",
+     "n": 25705,
+     "d": ""
+    },
+    {
+     "t": "被鲸鱼吞进嘴巴一定要剧烈挣扎",
+     "u": "https://s.weibo.com/weibo?q=%23%E8%A2%AB%E9%B2%B8%E9%B1%BC%E5%90%9E%E8%BF%9B%E5%98%B4%E5%B7%B4%E4%B8%80%E5%AE%9A%E8%A6%81%E5%89%A7%E7%83%88%E6%8C%A3%E6%89%8E%23",
+     "n": 25397,
+     "d": ""
+    },
+    {
+     "t": "谷建芬起诉抖音",
+     "u": "https://s.weibo.com/weibo?q=%23%E8%B0%B7%E5%BB%BA%E8%8A%AC%E8%B5%B7%E8%AF%89%E6%8A%96%E9%9F%B3%23",
+     "n": 25389,
+     "d": ""
+    },
+    {
+     "t": "马航MH370可能坠落地",
+     "u": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E8%88%AAMH370%E5%8F%AF%E8%83%BD%E5%9D%A0%E8%90%BD%E5%9C%B0%23",
+     "n": 25376,
+     "d": ""
+    },
+    {
+     "t": "云初令 后会友期",
+     "u": "https://s.weibo.com/weibo?q=%E4%BA%91%E5%88%9D%E4%BB%A4%20%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F",
+     "n": 25372,
+     "d": ""
+    },
+    {
+     "t": "考公女生想见考研男友他说再说",
+     "u": "https://s.weibo.com/weibo?q=%E8%80%83%E5%85%AC%E5%A5%B3%E7%94%9F%E6%83%B3%E8%A7%81%E8%80%83%E7%A0%94%E7%94%B7%E5%8F%8B%E4%BB%96%E8%AF%B4%E5%86%8D%E8%AF%B4",
+     "n": 25357,
+     "d": ""
+    },
+    {
+     "t": "宗师 KPL",
+     "u": "https://s.weibo.com/weibo?q=%E5%AE%97%E5%B8%88%20KPL",
+     "n": 25346,
+     "d": ""
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "baidu",
+   "name": "百度热搜",
+   "sub": "实时",
+   "region": "cn",
+   "home": "https://top.baidu.com/board?tab=realtime",
+   "unit": "",
+   "items": [
+    {
+     "t": "中央军委主席习近平签署命令",
+     "u": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%86%9B%E5%A7%94%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%AD%BE%E7%BD%B2%E5%91%BD%E4%BB%A4",
+     "n": 7904394,
+     "d": ""
+    },
+    {
+     "t": "顺丰回应“货到付款”事件",
+     "u": "https://www.baidu.com/s?wd=%E9%A1%BA%E4%B8%B0%E5%9B%9E%E5%BA%94%E2%80%9C%E8%B4%A7%E5%88%B0%E4%BB%98%E6%AC%BE%E2%80%9D%E4%BA%8B%E4%BB%B6",
+     "n": 7808563,
+     "d": ""
+    },
+    {
+     "t": "“老辈子种菜真是没轻没重的”",
+     "u": "https://www.baidu.com/s?wd=%E2%80%9C%E8%80%81%E8%BE%88%E5%AD%90%E7%A7%8D%E8%8F%9C%E7%9C%9F%E6%98%AF%E6%B2%A1%E8%BD%BB%E6%B2%A1%E9%87%8D%E7%9A%84%E2%80%9D",
+     "n": 7713283,
+     "d": ""
+    },
+    {
+     "t": "“青春小店”如何激发城市活力",
+     "u": "https://www.baidu.com/s?wd=%E2%80%9C%E9%9D%92%E6%98%A5%E5%B0%8F%E5%BA%97%E2%80%9D%E5%A6%82%E4%BD%95%E6%BF%80%E5%8F%91%E5%9F%8E%E5%B8%82%E6%B4%BB%E5%8A%9B",
+     "n": 7617434,
+     "d": ""
+    },
+    {
+     "t": "王晶电影《麻将女王》内地票房3.5万",
+     "u": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%99%B6%E7%94%B5%E5%BD%B1%E3%80%8A%E9%BA%BB%E5%B0%86%E5%A5%B3%E7%8E%8B%E3%80%8B%E5%86%85%E5%9C%B0%E7%A5%A8%E6%88%BF3.5%E4%B8%87",
+     "n": 7522881,
+     "d": ""
+    },
+    {
+     "t": "俞敏洪开始“卖课”了",
+     "u": "https://www.baidu.com/s?wd=%E4%BF%9E%E6%95%8F%E6%B4%AA%E5%BC%80%E5%A7%8B%E2%80%9C%E5%8D%96%E8%AF%BE%E2%80%9D%E4%BA%86",
+     "n": 7429051,
+     "d": ""
+    },
+    {
+     "t": "比特币大涨 重新升破5万美元",
+     "u": "https://www.baidu.com/s?wd=%E6%AF%94%E7%89%B9%E5%B8%81%E5%A4%A7%E6%B6%A8+%E9%87%8D%E6%96%B0%E5%8D%87%E7%A0%B45%E4%B8%87%E7%BE%8E%E5%85%83",
+     "n": 7328833,
+     "d": ""
+    },
+    {
+     "t": "谢娜10年没联系张卫健",
+     "u": "https://www.baidu.com/s?wd=%E8%B0%A2%E5%A8%9C10%E5%B9%B4%E6%B2%A1%E8%81%94%E7%B3%BB%E5%BC%A0%E5%8D%AB%E5%81%A5",
+     "n": 7235249,
+     "d": ""
+    },
+    {
+     "t": "贴息政策倒计时 银行坐不住了",
+     "u": "https://www.baidu.com/s?wd=%E8%B4%B4%E6%81%AF%E6%94%BF%E7%AD%96%E5%80%92%E8%AE%A1%E6%97%B6+%E9%93%B6%E8%A1%8C%E5%9D%90%E4%B8%8D%E4%BD%8F%E4%BA%86",
+     "n": 7143955,
+     "d": ""
+    },
+    {
+     "t": "对巨贪适用死刑 击碎腐败侥幸",
+     "u": "https://www.baidu.com/s?wd=%E5%AF%B9%E5%B7%A8%E8%B4%AA%E9%80%82%E7%94%A8%E6%AD%BB%E5%88%91+%E5%87%BB%E7%A2%8E%E8%85%90%E8%B4%A5%E4%BE%A5%E5%B9%B8",
+     "n": 7047621,
+     "d": ""
+    },
+    {
+     "t": "洪秀柱率团参观中国航展",
+     "u": "https://www.baidu.com/s?wd=%E6%B4%AA%E7%A7%80%E6%9F%B1%E7%8E%87%E5%9B%A2%E5%8F%82%E8%A7%82%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+     "n": 6950281,
+     "d": ""
+    },
+    {
+     "t": "“茶楼伤人案致9死通报”系伪造",
+     "u": "https://www.baidu.com/s?wd=%E2%80%9C%E8%8C%B6%E6%A5%BC%E4%BC%A4%E4%BA%BA%E6%A1%88%E8%87%B49%E6%AD%BB%E9%80%9A%E6%8A%A5%E2%80%9D%E7%B3%BB%E4%BC%AA%E9%80%A0",
+     "n": 6848564,
+     "d": "近日，网传简阳茶楼伤人事件伪造警情通报，夸大伤亡人数。官方通报公布真实情况，嫌疑人已被刑拘，请勿传播虚假消息。"
+    },
+    {
+     "t": "上海74岁富豪在家门口遇害",
+     "u": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B774%E5%B2%81%E5%AF%8C%E8%B1%AA%E5%9C%A8%E5%AE%B6%E9%97%A8%E5%8F%A3%E9%81%87%E5%AE%B3",
+     "n": 6751699,
+     "d": ""
+    },
+    {
+     "t": "被害华人女工儿子坚称只是手机坏了",
+     "u": "https://www.baidu.com/s?wd=%E8%A2%AB%E5%AE%B3%E5%8D%8E%E4%BA%BA%E5%A5%B3%E5%B7%A5%E5%84%BF%E5%AD%90%E5%9D%9A%E7%A7%B0%E5%8F%AA%E6%98%AF%E6%89%8B%E6%9C%BA%E5%9D%8F%E4%BA%86",
+     "n": 6666065,
+     "d": ""
+    },
+    {
+     "t": "楼下养了约80只猫被楼上起诉",
+     "u": "https://www.baidu.com/s?wd=%E6%A5%BC%E4%B8%8B%E5%85%BB%E4%BA%86%E7%BA%A680%E5%8F%AA%E7%8C%AB%E8%A2%AB%E6%A5%BC%E4%B8%8A%E8%B5%B7%E8%AF%89",
+     "n": 6567150,
+     "d": ""
+    },
+    {
+     "t": "金银油集体上涨",
+     "u": "https://www.baidu.com/s?wd=%E9%87%91%E9%93%B6%E6%B2%B9%E9%9B%86%E4%BD%93%E4%B8%8A%E6%B6%A8",
+     "n": 6464107,
+     "d": ""
+    },
+    {
+     "t": "中俄蒙罕见公开表态 日本心虚了",
+     "u": "https://www.baidu.com/s?wd=%E4%B8%AD%E4%BF%84%E8%92%99%E7%BD%95%E8%A7%81%E5%85%AC%E5%BC%80%E8%A1%A8%E6%80%81+%E6%97%A5%E6%9C%AC%E5%BF%83%E8%99%9A%E4%BA%86",
+     "n": 6372583,
+     "d": ""
+    },
+    {
+     "t": "男子辞职减肥7个月瘦50斤",
+     "u": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%BE%9E%E8%81%8C%E5%87%8F%E8%82%A57%E4%B8%AA%E6%9C%88%E7%98%A650%E6%96%A4",
+     "n": 6287659,
+     "d": ""
+    },
+    {
+     "t": "航展突遇强降雨 观众直升机下躲雨",
+     "u": "https://www.baidu.com/s?wd=%E8%88%AA%E5%B1%95%E7%AA%81%E9%81%87%E5%BC%BA%E9%99%8D%E9%9B%A8+%E8%A7%82%E4%BC%97%E7%9B%B4%E5%8D%87%E6%9C%BA%E4%B8%8B%E8%BA%B2%E9%9B%A8",
+     "n": 6192148,
+     "d": ""
+    },
+    {
+     "t": "在3人微信群“八卦”同事被告上法庭",
+     "u": "https://www.baidu.com/s?wd=%E5%9C%A83%E4%BA%BA%E5%BE%AE%E4%BF%A1%E7%BE%A4%E2%80%9C%E5%85%AB%E5%8D%A6%E2%80%9D%E5%90%8C%E4%BA%8B%E8%A2%AB%E5%91%8A%E4%B8%8A%E6%B3%95%E5%BA%AD",
+     "n": 6088056,
+     "d": ""
+    },
+    {
+     "t": "为什么大多数女鞋都从成都发货",
+     "u": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%A4%9A%E6%95%B0%E5%A5%B3%E9%9E%8B%E9%83%BD%E4%BB%8E%E6%88%90%E9%83%BD%E5%8F%91%E8%B4%A7",
+     "n": 5998434,
+     "d": ""
+    },
+    {
+     "t": "大漠叔叔：中国新装备先进得像开挂",
+     "u": "https://www.baidu.com/s?wd=%E5%A4%A7%E6%BC%A0%E5%8F%94%E5%8F%94%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%A3%85%E5%A4%87%E5%85%88%E8%BF%9B%E5%BE%97%E5%83%8F%E5%BC%80%E6%8C%82",
+     "n": 5899711,
+     "d": ""
+    },
+    {
+     "t": "大众汽车员工主动离职奖励36万元",
+     "u": "https://www.baidu.com/s?wd=%E5%A4%A7%E4%BC%97%E6%B1%BD%E8%BD%A6%E5%91%98%E5%B7%A5%E4%B8%BB%E5%8A%A8%E7%A6%BB%E8%81%8C%E5%A5%96%E5%8A%B136%E4%B8%87%E5%85%83",
+     "n": 5795419,
+     "d": ""
+    },
+    {
+     "t": "西交大副教授有不正当关系？多方回应",
+     "u": "https://www.baidu.com/s?wd=%E8%A5%BF%E4%BA%A4%E5%A4%A7%E5%89%AF%E6%95%99%E6%8E%88%E6%9C%89%E4%B8%8D%E6%AD%A3%E5%BD%93%E5%85%B3%E7%B3%BB%EF%BC%9F%E5%A4%9A%E6%96%B9%E5%9B%9E%E5%BA%94",
+     "n": 5700749,
+     "d": ""
+    },
+    {
+     "t": "曝普京APEC期间再三追问高市目的",
+     "u": "https://www.baidu.com/s?wd=%E6%9B%9D%E6%99%AE%E4%BA%ACAPEC%E6%9C%9F%E9%97%B4%E5%86%8D%E4%B8%89%E8%BF%BD%E9%97%AE%E9%AB%98%E5%B8%82%E7%9B%AE%E7%9A%84",
+     "n": 5607954,
+     "d": ""
+    },
+    {
+     "t": "曝沈腾已经在看长剧剧本",
+     "u": "https://www.baidu.com/s?wd=%E6%9B%9D%E6%B2%88%E8%85%BE%E5%B7%B2%E7%BB%8F%E5%9C%A8%E7%9C%8B%E9%95%BF%E5%89%A7%E5%89%A7%E6%9C%AC",
+     "n": 5522821,
+     "d": ""
+    },
+    {
+     "t": "1万元1天只赚2毛钱 余额宝们不香了",
+     "u": "https://www.baidu.com/s?wd=1%E4%B8%87%E5%85%831%E5%A4%A9%E5%8F%AA%E8%B5%9A2%E6%AF%9B%E9%92%B1+%E4%BD%99%E9%A2%9D%E5%AE%9D%E4%BB%AC%E4%B8%8D%E9%A6%99%E4%BA%86",
+     "n": 5418425,
+     "d": ""
+    },
+    {
+     "t": "纽约39岁华人女工遇害",
+     "u": "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A639%E5%B2%81%E5%8D%8E%E4%BA%BA%E5%A5%B3%E5%B7%A5%E9%81%87%E5%AE%B3",
+     "n": 5314749,
+     "d": ""
+    },
+    {
+     "t": "不让学生吃饱不配办学",
+     "u": "https://www.baidu.com/s?wd=%E4%B8%8D%E8%AE%A9%E5%AD%A6%E7%94%9F%E5%90%83%E9%A5%B1%E4%B8%8D%E9%85%8D%E5%8A%9E%E5%AD%A6",
+     "n": 5216919,
+     "d": ""
+    },
+    {
+     "t": "字节办公椅原价超8000元",
+     "u": "https://www.baidu.com/s?wd=%E5%AD%97%E8%8A%82%E5%8A%9E%E5%85%AC%E6%A4%85%E5%8E%9F%E4%BB%B7%E8%B6%858000%E5%85%83",
+     "n": 5136546,
+     "d": ""
+    },
+    {
+     "t": "张雪：想向美的学习公司怎么治理",
+     "u": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%EF%BC%9A%E6%83%B3%E5%90%91%E7%BE%8E%E7%9A%84%E5%AD%A6%E4%B9%A0%E5%85%AC%E5%8F%B8%E6%80%8E%E4%B9%88%E6%B2%BB%E7%90%86",
+     "n": 5027616,
+     "d": ""
+    },
+    {
+     "t": "梁咏琪回应拒绝《浪姐》邀约",
+     "u": "https://www.baidu.com/s?wd=%E6%A2%81%E5%92%8F%E7%90%AA%E5%9B%9E%E5%BA%94%E6%8B%92%E7%BB%9D%E3%80%8A%E6%B5%AA%E5%A7%90%E3%80%8B%E9%82%80%E7%BA%A6",
+     "n": 4934036,
+     "d": ""
+    },
+    {
+     "t": "国之重器+1 有望精准“爆破”癌细胞",
+     "u": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%B9%8B%E9%87%8D%E5%99%A8%2B1+%E6%9C%89%E6%9C%9B%E7%B2%BE%E5%87%86%E2%80%9C%E7%88%86%E7%A0%B4%E2%80%9D%E7%99%8C%E7%BB%86%E8%83%9E",
+     "n": 4858707,
+     "d": ""
+    },
+    {
+     "t": "电车碰撞后60分钟内不应爆炸起火",
+     "u": "https://www.baidu.com/s?wd=%E7%94%B5%E8%BD%A6%E7%A2%B0%E6%92%9E%E5%90%8E60%E5%88%86%E9%92%9F%E5%86%85%E4%B8%8D%E5%BA%94%E7%88%86%E7%82%B8%E8%B5%B7%E7%81%AB",
+     "n": 4759170,
+     "d": ""
+    },
+    {
+     "t": "污蔑梁杰财的“银行姐”被QQ音乐屏蔽",
+     "u": "https://www.baidu.com/s?wd=%E6%B1%A1%E8%94%91%E6%A2%81%E6%9D%B0%E8%B4%A2%E7%9A%84%E2%80%9C%E9%93%B6%E8%A1%8C%E5%A7%90%E2%80%9D%E8%A2%ABQQ%E9%9F%B3%E4%B9%90%E5%B1%8F%E8%94%BD",
+     "n": 4664088,
+     "d": ""
+    },
+    {
+     "t": "总决赛：陈雨菲2-0辛杜掀翻世锦赛冠军",
+     "u": "https://www.baidu.com/s?wd=%E6%80%BB%E5%86%B3%E8%B5%9B%EF%BC%9A%E9%99%88%E9%9B%A8%E8%8F%B22-0%E8%BE%9B%E6%9D%9C%E6%8E%80%E7%BF%BB%E4%B8%96%E9%94%A6%E8%B5%9B%E5%86%A0%E5%86%9B",
+     "n": 4571970,
+     "d": ""
+    },
+    {
+     "t": "董明珠现身航展打卡歼-35A",
+     "u": "https://www.baidu.com/s?wd=%E8%91%A3%E6%98%8E%E7%8F%A0%E7%8E%B0%E8%BA%AB%E8%88%AA%E5%B1%95%E6%89%93%E5%8D%A1%E6%AD%BC-35A",
+     "n": 4446173,
+     "d": ""
+    },
+    {
+     "t": "官方通报连云港一中学强制订报",
+     "u": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E8%BF%9E%E4%BA%91%E6%B8%AF%E4%B8%80%E4%B8%AD%E5%AD%A6%E5%BC%BA%E5%88%B6%E8%AE%A2%E6%8A%A5",
+     "n": 4363615,
+     "d": ""
+    },
+    {
+     "t": "盘活120亿、省下8亿",
+     "u": "https://www.baidu.com/s?wd=%E7%9B%98%E6%B4%BB120%E4%BA%BF%E3%80%81%E7%9C%81%E4%B8%8B8%E4%BA%BF",
+     "n": 4264478,
+     "d": ""
+    },
+    {
+     "t": "航展飞行表演前飞行员手拿小飞机排练",
+     "u": "https://www.baidu.com/s?wd=%E8%88%AA%E5%B1%95%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94%E5%89%8D%E9%A3%9E%E8%A1%8C%E5%91%98%E6%89%8B%E6%8B%BF%E5%B0%8F%E9%A3%9E%E6%9C%BA%E6%8E%92%E7%BB%83",
+     "n": 4170155,
+     "d": ""
+    },
+    {
+     "t": "何润东与妻子曾秘密恋爱9年",
+     "u": "https://www.baidu.com/s?wd=%E4%BD%95%E6%B6%A6%E4%B8%9C%E4%B8%8E%E5%A6%BB%E5%AD%90%E6%9B%BE%E7%A7%98%E5%AF%86%E6%81%8B%E7%88%B19%E5%B9%B4",
+     "n": 4083945,
+     "d": ""
+    },
+    {
+     "t": "梁杰财家人签证已基本办妥",
+     "u": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%AE%B6%E4%BA%BA%E7%AD%BE%E8%AF%81%E5%B7%B2%E5%9F%BA%E6%9C%AC%E5%8A%9E%E5%A6%A5",
+     "n": 3991171,
+     "d": ""
+    },
+    {
+     "t": "“钢铁侠”晒与刘思慕互动",
+     "u": "https://www.baidu.com/s?wd=%E2%80%9C%E9%92%A2%E9%93%81%E4%BE%A0%E2%80%9D%E6%99%92%E4%B8%8E%E5%88%98%E6%80%9D%E6%85%95%E4%BA%92%E5%8A%A8",
+     "n": 3894523,
+     "d": ""
+    },
+    {
+     "t": "76岁退役飞行员穿歼6飞行服现身航展",
+     "u": "https://www.baidu.com/s?wd=76%E5%B2%81%E9%80%80%E5%BD%B9%E9%A3%9E%E8%A1%8C%E5%91%98%E7%A9%BF%E6%AD%BC6%E9%A3%9E%E8%A1%8C%E6%9C%8D%E7%8E%B0%E8%BA%AB%E8%88%AA%E5%B1%95",
+     "n": 3778987,
+     "d": ""
+    },
+    {
+     "t": "《流浪地球3》首支片段解析",
+     "u": "https://www.baidu.com/s?wd=%E3%80%8A%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E3%80%8B%E9%A6%96%E6%94%AF%E7%89%87%E6%AE%B5%E8%A7%A3%E6%9E%90",
+     "n": 3678622,
+     "d": ""
+    },
+    {
+     "t": "冯德伦曾试镜《蜘蛛侠2》落选",
+     "u": "https://www.baidu.com/s?wd=%E5%86%AF%E5%BE%B7%E4%BC%A6%E6%9B%BE%E8%AF%95%E9%95%9C%E3%80%8A%E8%9C%98%E8%9B%9B%E4%BE%A02%E3%80%8B%E8%90%BD%E9%80%89",
+     "n": 3622085,
+     "d": ""
+    },
+    {
+     "t": "上交所召开座谈会：对A股前景充满信心",
+     "u": "https://www.baidu.com/s?wd=%E4%B8%8A%E4%BA%A4%E6%89%80%E5%8F%AC%E5%BC%80%E5%BA%A7%E8%B0%88%E4%BC%9A%EF%BC%9A%E5%AF%B9A%E8%82%A1%E5%89%8D%E6%99%AF%E5%85%85%E6%BB%A1%E4%BF%A1%E5%BF%83",
+     "n": 3493112,
+     "d": ""
+    },
+    {
+     "t": "湖北舰甲板上直升机为大家遮风挡雨",
+     "u": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8C%97%E8%88%B0%E7%94%B2%E6%9D%BF%E4%B8%8A%E7%9B%B4%E5%8D%87%E6%9C%BA%E4%B8%BA%E5%A4%A7%E5%AE%B6%E9%81%AE%E9%A3%8E%E6%8C%A1%E9%9B%A8",
+     "n": 3406132,
+     "d": ""
+    },
+    {
+     "t": "2人用5000多张假邮票寄信逃邮资2.5万",
+     "u": "https://www.baidu.com/s?wd=2%E4%BA%BA%E7%94%A85000%E5%A4%9A%E5%BC%A0%E5%81%87%E9%82%AE%E7%A5%A8%E5%AF%84%E4%BF%A1%E9%80%83%E9%82%AE%E8%B5%842.5%E4%B8%87",
+     "n": 3333563,
+     "d": ""
+    },
+    {
+     "t": "航展记者用上“赛博外挂”传素材",
+     "u": "https://www.baidu.com/s?wd=%E8%88%AA%E5%B1%95%E8%AE%B0%E8%80%85%E7%94%A8%E4%B8%8A%E2%80%9C%E8%B5%9B%E5%8D%9A%E5%A4%96%E6%8C%82%E2%80%9D%E4%BC%A0%E7%B4%A0%E6%9D%90",
+     "n": 3197246,
+     "d": ""
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "douyin",
+   "name": "抖音热榜",
+   "sub": "实时",
+   "region": "cn",
+   "home": "https://www.douyin.com/hot",
+   "unit": "",
+   "items": [
+    {
+     "t": "61岁中国籍女性在日本横滨遇袭",
+     "u": "https://www.douyin.com/search/61%E5%B2%81%E4%B8%AD%E5%9B%BD%E7%B1%8D%E5%A5%B3%E6%80%A7%E5%9C%A8%E6%97%A5%E6%9C%AC%E6%A8%AA%E6%BB%A8%E9%81%87%E8%A2%AD",
+     "n": 12111011,
+     "d": ""
+    },
+    {
+     "t": "第十六届中国航展",
+     "u": "https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+     "n": 11394665,
+     "d": ""
+    },
+    {
+     "t": "建设统一大市场如何让百姓有感有得",
+     "u": "https://www.douyin.com/search/%E5%BB%BA%E8%AE%BE%E7%BB%9F%E4%B8%80%E5%A4%A7%E5%B8%82%E5%9C%BA%E5%A6%82%E4%BD%95%E8%AE%A9%E7%99%BE%E5%A7%93%E6%9C%89%E6%84%9F%E6%9C%89%E5%BE%97",
+     "n": 11100463,
+     "d": ""
+    },
+    {
+     "t": "漠河迎-40℃极寒天气",
+     "u": "https://www.douyin.com/search/%E6%BC%A0%E6%B2%B3%E8%BF%8E-40%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94",
+     "n": 11099807,
+     "d": ""
+    },
+    {
+     "t": "欧冠多特蒙德vs国际米兰",
+     "u": "https://www.douyin.com/search/%E6%AC%A7%E5%86%A0%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7vs%E5%9B%BD%E9%99%85%E7%B1%B3%E5%85%B0",
+     "n": 10467545,
+     "d": ""
+    },
+    {
+     "t": "这是我的跨年穿搭",
+     "u": "https://www.douyin.com/search/%E8%BF%99%E6%98%AF%E6%88%91%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD",
+     "n": 10436139,
+     "d": ""
+    },
+    {
+     "t": "飞行员郑鑫处置险情荣立一等功",
+     "u": "https://www.douyin.com/search/%E9%A3%9E%E8%A1%8C%E5%91%98%E9%83%91%E9%91%AB%E5%A4%84%E7%BD%AE%E9%99%A9%E6%83%85%E8%8D%A3%E7%AB%8B%E4%B8%80%E7%AD%89%E5%8A%9F",
+     "n": 9265498,
+     "d": ""
+    },
+    {
+     "t": "胡先煦听伯伯的话咱去天津",
+     "u": "https://www.douyin.com/search/%E8%83%A1%E5%85%88%E7%85%A6%E5%90%AC%E4%BC%AF%E4%BC%AF%E7%9A%84%E8%AF%9D%E5%92%B1%E5%8E%BB%E5%A4%A9%E6%B4%A5",
+     "n": 9234588,
+     "d": ""
+    },
+    {
+     "t": "三角洲纵横巅峰赛即将上线",
+     "u": "https://www.douyin.com/search/%E4%B8%89%E8%A7%92%E6%B4%B2%E7%BA%B5%E6%A8%AA%E5%B7%85%E5%B3%B0%E8%B5%9B%E5%8D%B3%E5%B0%86%E4%B8%8A%E7%BA%BF",
+     "n": 9202550,
+     "d": ""
+    },
+    {
+     "t": "拜仁3:5不敌布拉格斯拉维亚",
+     "u": "https://www.douyin.com/search/%E6%8B%9C%E4%BB%813%3A5%E4%B8%8D%E6%95%8C%E5%B8%83%E6%8B%89%E6%A0%BC%E6%96%AF%E6%8B%89%E7%BB%B4%E4%BA%9A",
+     "n": 9160285,
+     "d": ""
+    },
+    {
+     "t": "专访前驯鲸师邵然",
+     "u": "https://www.douyin.com/search/%E4%B8%93%E8%AE%BF%E5%89%8D%E9%A9%AF%E9%B2%B8%E5%B8%88%E9%82%B5%E7%84%B6",
+     "n": 9129644,
+     "d": ""
+    },
+    {
+     "t": "异环1.6版本前瞻",
+     "u": "https://www.douyin.com/search/%E5%BC%82%E7%8E%AF1.6%E7%89%88%E6%9C%AC%E5%89%8D%E7%9E%BB",
+     "n": 8949545,
+     "d": ""
+    },
+    {
+     "t": "“成都一茶楼9人死亡警情通报”系伪造",
+     "u": "https://www.douyin.com/search/%E2%80%9C%E6%88%90%E9%83%BD%E4%B8%80%E8%8C%B6%E6%A5%BC9%E4%BA%BA%E6%AD%BB%E4%BA%A1%E8%AD%A6%E6%83%85%E9%80%9A%E6%8A%A5%E2%80%9D%E7%B3%BB%E4%BC%AA%E9%80%A0",
+     "n": 8864454,
+     "d": ""
+    },
+    {
+     "t": "欧冠利物浦vs波尔图",
+     "u": "https://www.douyin.com/search/%E6%AC%A7%E5%86%A0%E5%88%A9%E7%89%A9%E6%B5%A6vs%E6%B3%A2%E5%B0%94%E5%9B%BE",
+     "n": 8848536,
+     "d": ""
+    },
+    {
+     "t": "宗师称有打职业规划",
+     "u": "https://www.douyin.com/search/%E5%AE%97%E5%B8%88%E7%A7%B0%E6%9C%89%E6%89%93%E8%81%8C%E4%B8%9A%E8%A7%84%E5%88%92",
+     "n": 8709933,
+     "d": ""
+    },
+    {
+     "t": "“22亿巨贪”杨有林被执行死刑",
+     "u": "https://www.douyin.com/search/%E2%80%9C22%E4%BA%BF%E5%B7%A8%E8%B4%AA%E2%80%9D%E6%9D%A8%E6%9C%89%E6%9E%97%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
+     "n": 8606539,
+     "d": ""
+    },
+    {
+     "t": "云初令观后感我先说",
+     "u": "https://www.douyin.com/search/%E4%BA%91%E5%88%9D%E4%BB%A4%E8%A7%82%E5%90%8E%E6%84%9F%E6%88%91%E5%85%88%E8%AF%B4",
+     "n": 8426251,
+     "d": ""
+    },
+    {
+     "t": "虞书欣通关破局云初令",
+     "u": "https://www.douyin.com/search/%E8%99%9E%E4%B9%A6%E6%AC%A3%E9%80%9A%E5%85%B3%E7%A0%B4%E5%B1%80%E4%BA%91%E5%88%9D%E4%BB%A4",
+     "n": 8128612,
+     "d": ""
+    },
+    {
+     "t": "我被气哭就这样",
+     "u": "https://www.douyin.com/search/%E6%88%91%E8%A2%AB%E6%B0%94%E5%93%AD%E5%B0%B1%E8%BF%99%E6%A0%B7",
+     "n": 7787258,
+     "d": ""
+    },
+    {
+     "t": "圣诞抽象穿搭大赏",
+     "u": "https://www.douyin.com/search/%E5%9C%A3%E8%AF%9E%E6%8A%BD%E8%B1%A1%E7%A9%BF%E6%90%AD%E5%A4%A7%E8%B5%8F",
+     "n": 7787098,
+     "d": ""
+    },
+    {
+     "t": "VCT2027赛季赛程出炉",
+     "u": "https://www.douyin.com/search/VCT2027%E8%B5%9B%E5%AD%A3%E8%B5%9B%E7%A8%8B%E5%87%BA%E7%82%89",
+     "n": 7756479,
+     "d": ""
+    },
+    {
+     "t": "此刻的生活混剪挑战",
+     "u": "https://www.douyin.com/search/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E6%B7%B7%E5%89%AA%E6%8C%91%E6%88%98",
+     "n": 7749089,
+     "d": ""
+    },
+    {
+     "t": "现发4演我上班belike",
+     "u": "https://www.douyin.com/search/%E7%8E%B0%E5%8F%914%E6%BC%94%E6%88%91%E4%B8%8A%E7%8F%ADbelike",
+     "n": 7742576,
+     "d": ""
+    },
+    {
+     "t": "爱我的人别紧张",
+     "u": "https://www.douyin.com/search/%E7%88%B1%E6%88%91%E7%9A%84%E4%BA%BA%E5%88%AB%E7%B4%A7%E5%BC%A0",
+     "n": 7732912,
+     "d": ""
+    },
+    {
+     "t": "云初令开播",
+     "u": "https://www.douyin.com/search/%E4%BA%91%E5%88%9D%E4%BB%A4%E5%BC%80%E6%92%AD",
+     "n": 7716979,
+     "d": ""
+    },
+    {
+     "t": "AI版的聊斋系列太好看了",
+     "u": "https://www.douyin.com/search/AI%E7%89%88%E7%9A%84%E8%81%8A%E6%96%8B%E7%B3%BB%E5%88%97%E5%A4%AA%E5%A5%BD%E7%9C%8B%E4%BA%86",
+     "n": 7713427,
+     "d": ""
+    },
+    {
+     "t": "三角洲更新前瞻",
+     "u": "https://www.douyin.com/search/%E4%B8%89%E8%A7%92%E6%B4%B2%E6%9B%B4%E6%96%B0%E5%89%8D%E7%9E%BB",
+     "n": 7711960,
+     "d": ""
+    },
+    {
+     "t": "我的2026年度自我总结",
+     "u": "https://www.douyin.com/search/%E6%88%91%E7%9A%842026%E5%B9%B4%E5%BA%A6%E8%87%AA%E6%88%91%E6%80%BB%E7%BB%93",
+     "n": 7705282,
+     "d": ""
+    },
+    {
+     "t": "电影流浪地球3发布首支片段",
+     "u": "https://www.douyin.com/search/%E7%94%B5%E5%BD%B1%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E5%8F%91%E5%B8%83%E9%A6%96%E6%94%AF%E7%89%87%E6%AE%B5",
+     "n": 7705166,
+     "d": ""
+    },
+    {
+     "t": "甲亢哥直播为西湖醋鱼正名",
+     "u": "https://www.douyin.com/search/%E7%94%B2%E4%BA%A2%E5%93%A5%E7%9B%B4%E6%92%AD%E4%B8%BA%E8%A5%BF%E6%B9%96%E9%86%8B%E9%B1%BC%E6%AD%A3%E5%90%8D",
+     "n": 7703861,
+     "d": ""
+    },
+    {
+     "t": "告别2026迎接2027",
+     "u": "https://www.douyin.com/search/%E5%91%8A%E5%88%AB2026%E8%BF%8E%E6%8E%A52027",
+     "n": 7701309,
+     "d": ""
+    },
+    {
+     "t": "想和我一起跨年的可以预约了",
+     "u": "https://www.douyin.com/search/%E6%83%B3%E5%92%8C%E6%88%91%E4%B8%80%E8%B5%B7%E8%B7%A8%E5%B9%B4%E7%9A%84%E5%8F%AF%E4%BB%A5%E9%A2%84%E7%BA%A6%E4%BA%86",
+     "n": 7698127,
+     "d": ""
+    },
+    {
+     "t": "高考成绩是按我盲选的来吗",
+     "u": "https://www.douyin.com/search/%E9%AB%98%E8%80%83%E6%88%90%E7%BB%A9%E6%98%AF%E6%8C%89%E6%88%91%E7%9B%B2%E9%80%89%E7%9A%84%E6%9D%A5%E5%90%97",
+     "n": 7696319,
+     "d": ""
+    },
+    {
+     "t": "CUBAL北化47:76清华",
+     "u": "https://www.douyin.com/search/CUBAL%E5%8C%97%E5%8C%9647%3A76%E6%B8%85%E5%8D%8E",
+     "n": 7681956,
+     "d": ""
+    },
+    {
+     "t": "叮铃铃一响时尚大片出场",
+     "u": "https://www.douyin.com/search/%E5%8F%AE%E9%93%83%E9%93%83%E4%B8%80%E5%93%8D%E6%97%B6%E5%B0%9A%E5%A4%A7%E7%89%87%E5%87%BA%E5%9C%BA",
+     "n": 7673185,
+     "d": ""
+    },
+    {
+     "t": "苹果糖成新晋热门甜品",
+     "u": "https://www.douyin.com/search/%E8%8B%B9%E6%9E%9C%E7%B3%96%E6%88%90%E6%96%B0%E6%99%8B%E7%83%AD%E9%97%A8%E7%94%9C%E5%93%81",
+     "n": 7665869,
+     "d": ""
+    },
+    {
+     "t": "刘耀文懵懵懵懵懵懵又是一年",
+     "u": "https://www.douyin.com/search/%E5%88%98%E8%80%80%E6%96%87%E6%87%B5%E6%87%B5%E6%87%B5%E6%87%B5%E6%87%B5%E6%87%B5%E5%8F%88%E6%98%AF%E4%B8%80%E5%B9%B4",
+     "n": 7662186,
+     "d": ""
+    },
+    {
+     "t": "噜噜被我拿捏住啦",
+     "u": "https://www.douyin.com/search/%E5%99%9C%E5%99%9C%E8%A2%AB%E6%88%91%E6%8B%BF%E6%8D%8F%E4%BD%8F%E5%95%A6",
+     "n": 7654522,
+     "d": ""
+    },
+    {
+     "t": "哥斯拉大战金刚3首曝预告",
+     "u": "https://www.douyin.com/search/%E5%93%A5%E6%96%AF%E6%8B%89%E5%A4%A7%E6%88%98%E9%87%91%E5%88%9A3%E9%A6%96%E6%9B%9D%E9%A2%84%E5%91%8A",
+     "n": 7652671,
+     "d": ""
+    },
+    {
+     "t": "严肃学习男生的年度风格穿搭",
+     "u": "https://www.douyin.com/search/%E4%B8%A5%E8%82%83%E5%AD%A6%E4%B9%A0%E7%94%B7%E7%94%9F%E7%9A%84%E5%B9%B4%E5%BA%A6%E9%A3%8E%E6%A0%BC%E7%A9%BF%E6%90%AD",
+     "n": 7650707,
+     "d": ""
+    },
+    {
+     "t": "暖fufu家居服睡衣主理人报到",
+     "u": "https://www.douyin.com/search/%E6%9A%96fufu%E5%AE%B6%E5%B1%85%E6%9C%8D%E7%9D%A1%E8%A1%A3%E4%B8%BB%E7%90%86%E4%BA%BA%E6%8A%A5%E5%88%B0",
+     "n": 7650683,
+     "d": ""
+    },
+    {
+     "t": "单县鸡汤羊油饼烟火气十足",
+     "u": "https://www.douyin.com/search/%E5%8D%95%E5%8E%BF%E9%B8%A1%E6%B1%A4%E7%BE%8A%E6%B2%B9%E9%A5%BC%E7%83%9F%E7%81%AB%E6%B0%94%E5%8D%81%E8%B6%B3",
+     "n": 7650192,
+     "d": ""
+    },
+    {
+     "t": "被自己的雪中漫步氛围感美到了",
+     "u": "https://www.douyin.com/search/%E8%A2%AB%E8%87%AA%E5%B7%B1%E7%9A%84%E9%9B%AA%E4%B8%AD%E6%BC%AB%E6%AD%A5%E6%B0%9B%E5%9B%B4%E6%84%9F%E7%BE%8E%E5%88%B0%E4%BA%86",
+     "n": 7648285,
+     "d": ""
+    },
+    {
+     "t": "金砖怎么才能切到一万块啊",
+     "u": "https://www.douyin.com/search/%E9%87%91%E7%A0%96%E6%80%8E%E4%B9%88%E6%89%8D%E8%83%BD%E5%88%87%E5%88%B0%E4%B8%80%E4%B8%87%E5%9D%97%E5%95%8A",
+     "n": 7648055,
+     "d": ""
+    },
+    {
+     "t": "田曦薇卡点舞表情管理满分",
+     "u": "https://www.douyin.com/search/%E7%94%B0%E6%9B%A6%E8%96%87%E5%8D%A1%E7%82%B9%E8%88%9E%E8%A1%A8%E6%83%85%E7%AE%A1%E7%90%86%E6%BB%A1%E5%88%86",
+     "n": 7644775,
+     "d": ""
+    },
+    {
+     "t": "全上海都在偶遇桃总克里斯埃文斯",
+     "u": "https://www.douyin.com/search/%E5%85%A8%E4%B8%8A%E6%B5%B7%E9%83%BD%E5%9C%A8%E5%81%B6%E9%81%87%E6%A1%83%E6%80%BB%E5%85%8B%E9%87%8C%E6%96%AF%E5%9F%83%E6%96%87%E6%96%AF",
+     "n": 7644694,
+     "d": ""
+    },
+    {
+     "t": "二狗蚌埠站开票",
+     "u": "https://www.douyin.com/search/%E4%BA%8C%E7%8B%97%E8%9A%8C%E5%9F%A0%E7%AB%99%E5%BC%80%E7%A5%A8",
+     "n": 7644543,
+     "d": ""
+    },
+    {
+     "t": "喜人奇妙夜3总宣传片上线",
+     "u": "https://www.douyin.com/search/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C3%E6%80%BB%E5%AE%A3%E4%BC%A0%E7%89%87%E4%B8%8A%E7%BA%BF",
+     "n": 7643857,
+     "d": ""
+    },
+    {
+     "t": "寻找西南山货红",
+     "u": "https://www.douyin.com/search/%E5%AF%BB%E6%89%BE%E8%A5%BF%E5%8D%97%E5%B1%B1%E8%B4%A7%E7%BA%A2",
+     "n": 7643421,
+     "d": ""
+    },
+    {
+     "t": "郭朴巴黎赛场复刻星爷名场面",
+     "u": "https://www.douyin.com/search/%E9%83%AD%E6%9C%B4%E5%B7%B4%E9%BB%8E%E8%B5%9B%E5%9C%BA%E5%A4%8D%E5%88%BB%E6%98%9F%E7%88%B7%E5%90%8D%E5%9C%BA%E9%9D%A2",
+     "n": 7642995,
+     "d": ""
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "toutiao",
+   "name": "今日头条",
+   "sub": "热点",
+   "region": "cn",
+   "home": "https://www.toutiao.com/",
+   "unit": "",
+   "items": [
+    {
+     "t": "评论员：中国已拿回钓鱼岛实际控制权",
+     "u": "https://www.toutiao.com/trending/7717268189817684531/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717268189817684531%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AF%84%E8%AE%BA%E5%91%98%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%B7%B2%E6%8B%BF%E5%9B%9E%E9%92%93%E9%B1%BC%E5%B2%9B%E5%AE%9E%E9%99%85%E6%8E%A7%E5%88%B6%E6%9D%83%22%7D&rank=&style_id=40132&topic_id=7717268189817684531",
+     "n": 38315386,
+     "d": ""
+    },
+    {
+     "t": "“22亿巨贪”杨有林被执行死刑",
+     "u": "https://www.toutiao.com/trending/7717225967739011110/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717225967739011110%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C22%E4%BA%BF%E5%B7%A8%E8%B4%AA%E2%80%9D%E6%9D%A8%E6%9C%89%E6%9E%97%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91%22%7D&rank=&style_id=40132&topic_id=7717225967739011110",
+     "n": 34669195,
+     "d": ""
+    },
+    {
+     "t": "科技向新 动能更新",
+     "u": "https://www.toutiao.com/article/7717234185823453706",
+     "n": 31369984,
+     "d": ""
+    },
+    {
+     "t": "顺丰回应货到付款事件",
+     "u": "https://www.toutiao.com/trending/7717150419612778537/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717150419612778537%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A1%BA%E4%B8%B0%E5%9B%9E%E5%BA%94%E8%B4%A7%E5%88%B0%E4%BB%98%E6%AC%BE%E4%BA%8B%E4%BB%B6%22%7D&rank=&style_id=40132&topic_id=7717150419612778537",
+     "n": 28384736,
+     "d": ""
+    },
+    {
+     "t": "中纪委连打三“虎”",
+     "u": "https://www.toutiao.com/trending/7717241906559991851/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717241906559991851%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E7%BA%AA%E5%A7%94%E8%BF%9E%E6%89%93%E4%B8%89%E2%80%9C%E8%99%8E%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7717241906559991851",
+     "n": 25683571,
+     "d": ""
+    },
+    {
+     "t": "美联储正在重演1996年那一幕",
+     "u": "https://www.toutiao.com/trending/7717237905587965467/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717237905587965467%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E8%81%94%E5%82%A8%E6%AD%A3%E5%9C%A8%E9%87%8D%E6%BC%941996%E5%B9%B4%E9%82%A3%E4%B8%80%E5%B9%95%22%7D&rank=&style_id=40132&topic_id=7717237905587965467",
+     "n": 23239456,
+     "d": ""
+    },
+    {
+     "t": "长城汽车魏建军：警惕海外孤儿车风险",
+     "u": "https://www.toutiao.com/trending/7716108194476949540/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716108194476949540%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%95%BF%E5%9F%8E%E6%B1%BD%E8%BD%A6%E9%AD%8F%E5%BB%BA%E5%86%9B%EF%BC%9A%E8%AD%A6%E6%83%95%E6%B5%B7%E5%A4%96%E5%AD%A4%E5%84%BF%E8%BD%A6%E9%A3%8E%E9%99%A9%22%7D&rank=&style_id=40132&topic_id=7716108194476949540",
+     "n": 21027929,
+     "d": ""
+    },
+    {
+     "t": "男子6年给生猪打肾上腺素获刑15年",
+     "u": "https://www.toutiao.com/trending/7717197319069925898/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717197319069925898%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%906%E5%B9%B4%E7%BB%99%E7%94%9F%E7%8C%AA%E6%89%93%E8%82%BE%E4%B8%8A%E8%85%BA%E7%B4%A0%E8%8E%B7%E5%88%9115%E5%B9%B4%22%7D&rank=&style_id=40132&topic_id=7717197319069925898",
+     "n": 19026857,
+     "d": ""
+    },
+    {
+     "t": "西交大一副教授有不正当关系？多方回应",
+     "u": "https://www.toutiao.com/trending/7717246303381507625/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717246303381507625%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%A5%BF%E4%BA%A4%E5%A4%A7%E4%B8%80%E5%89%AF%E6%95%99%E6%8E%88%E6%9C%89%E4%B8%8D%E6%AD%A3%E5%BD%93%E5%85%B3%E7%B3%BB%EF%BC%9F%E5%A4%9A%E6%96%B9%E5%9B%9E%E5%BA%94%22%7D&rank=&style_id=40132&topic_id=7717246303381507625",
+     "n": 17216212,
+     "d": ""
+    },
+    {
+     "t": "为什么猪肉越来越便宜了",
+     "u": "https://www.toutiao.com/trending/7717251881499627049/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717251881499627049%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%BA%E4%BB%80%E4%B9%88%E7%8C%AA%E8%82%89%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%BE%BF%E5%AE%9C%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7717251881499627049",
+     "n": 15577873,
+     "d": ""
+    },
+    {
+     "t": "茶楼伤人案致9死警情通报系伪造",
+     "u": "https://www.toutiao.com/trending/7716819991768825899/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716819991768825899%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8C%B6%E6%A5%BC%E4%BC%A4%E4%BA%BA%E6%A1%88%E8%87%B49%E6%AD%BB%E8%AD%A6%E6%83%85%E9%80%9A%E6%8A%A5%E7%B3%BB%E4%BC%AA%E9%80%A0%22%7D&rank=&style_id=40132&topic_id=7716819991768825899",
+     "n": 14095442,
+     "d": "refuteRumors"
+    },
+    {
+     "t": "纽约被捅77刀女工儿子不相信妈妈去世",
+     "u": "https://www.toutiao.com/trending/7717299498141322778/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717299498141322778%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BA%BD%E7%BA%A6%E8%A2%AB%E6%8D%8577%E5%88%80%E5%A5%B3%E5%B7%A5%E5%84%BF%E5%AD%90%E4%B8%8D%E7%9B%B8%E4%BF%A1%E5%A6%88%E5%A6%88%E5%8E%BB%E4%B8%96%22%7D&rank=&style_id=40132&topic_id=7717299498141322778",
+     "n": 12754084,
+     "d": ""
+    },
+    {
+     "t": "谁在悄悄抄底中国股票",
+     "u": "https://www.toutiao.com/trending/7717297846315126308/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717297846315126308%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%B0%81%E5%9C%A8%E6%82%84%E6%82%84%E6%8A%84%E5%BA%95%E4%B8%AD%E5%9B%BD%E8%82%A1%E7%A5%A8%22%7D&rank=&style_id=40132&topic_id=7717297846315126308",
+     "n": 11540372,
+     "d": ""
+    },
+    {
+     "t": "医生：35岁以后建议每年1次颈动脉超声",
+     "u": "https://www.toutiao.com/trending/7716895771635106314/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716895771635106314%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8C%BB%E7%94%9F%EF%BC%9A35%E5%B2%81%E4%BB%A5%E5%90%8E%E5%BB%BA%E8%AE%AE%E6%AF%8F%E5%B9%B41%E6%AC%A1%E9%A2%88%E5%8A%A8%E8%84%89%E8%B6%85%E5%A3%B0%22%7D&rank=&style_id=40132&topic_id=7716895771635106314",
+     "n": 10442160,
+     "d": ""
+    },
+    {
+     "t": "纽约强奸犯假释期间刺死华人女工",
+     "u": "https://www.toutiao.com/trending/7717193260078268467/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717193260078268467%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BA%BD%E7%BA%A6%E5%BC%BA%E5%A5%B8%E7%8A%AF%E5%81%87%E9%87%8A%E6%9C%9F%E9%97%B4%E5%88%BA%E6%AD%BB%E5%8D%8E%E4%BA%BA%E5%A5%B3%E5%B7%A5%22%7D&rank=&style_id=40132&topic_id=7717193260078268467",
+     "n": 9448457,
+     "d": ""
+    },
+    {
+     "t": "曝高市主动约见普京反被问有何目的",
+     "u": "https://www.toutiao.com/trending/7716790957785743370/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716790957785743370%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9B%9D%E9%AB%98%E5%B8%82%E4%B8%BB%E5%8A%A8%E7%BA%A6%E8%A7%81%E6%99%AE%E4%BA%AC%E5%8F%8D%E8%A2%AB%E9%97%AE%E6%9C%89%E4%BD%95%E7%9B%AE%E7%9A%84%22%7D&rank=&style_id=40132&topic_id=7716790957785743370",
+     "n": 8549318,
+     "d": ""
+    },
+    {
+     "t": "媒体：对巨贪适用死刑击碎腐败侥幸",
+     "u": "https://www.toutiao.com/trending/7717232222994793011/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2216%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717232222994793011%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AA%92%E4%BD%93%EF%BC%9A%E5%AF%B9%E5%B7%A8%E8%B4%AA%E9%80%82%E7%94%A8%E6%AD%BB%E5%88%91%E5%87%BB%E7%A2%8E%E8%85%90%E8%B4%A5%E4%BE%A5%E5%B9%B8%22%7D&rank=&style_id=40132&topic_id=7717232222994793011",
+     "n": 7735743,
+     "d": ""
+    },
+    {
+     "t": "全红婵滑雪刹不住直冲过来被女子抱住",
+     "u": "https://www.toutiao.com/trending/7716436970815209514/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%229%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716436970815209514%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%85%A8%E7%BA%A2%E5%A9%B5%E6%BB%91%E9%9B%AA%E5%88%B9%E4%B8%8D%E4%BD%8F%E7%9B%B4%E5%86%B2%E8%BF%87%E6%9D%A5%E8%A2%AB%E5%A5%B3%E5%AD%90%E6%8A%B1%E4%BD%8F%22%7D&rank=&style_id=40132&topic_id=7716436970815209514",
+     "n": 6999589,
+     "d": ""
+    },
+    {
+     "t": "院士：氘氘聚变才是人类的终极能源",
+     "u": "https://www.toutiao.com/trending/7717157016841797674/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717157016841797674%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%99%A2%E5%A3%AB%EF%BC%9A%E6%B0%98%E6%B0%98%E8%81%9A%E5%8F%98%E6%89%8D%E6%98%AF%E4%BA%BA%E7%B1%BB%E7%9A%84%E7%BB%88%E6%9E%81%E8%83%BD%E6%BA%90%22%7D&rank=&style_id=40132&topic_id=7717157016841797674",
+     "n": 6333490,
+     "d": ""
+    },
+    {
+     "t": "俄罗斯会对乌克兰正式宣战吗",
+     "u": "https://www.toutiao.com/trending/7717278253815172649/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717278253815172649%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BF%84%E7%BD%97%E6%96%AF%E4%BC%9A%E5%AF%B9%E4%B9%8C%E5%85%8B%E5%85%B0%E6%AD%A3%E5%BC%8F%E5%AE%A3%E6%88%98%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7717278253815172649",
+     "n": 5730779,
+     "d": "interpretation"
+    },
+    {
+     "t": "“卖导弹的小姐姐”又来中国航展了",
+     "u": "https://www.toutiao.com/trending/7716348951145840681/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716348951145840681%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E5%8D%96%E5%AF%BC%E5%BC%B9%E7%9A%84%E5%B0%8F%E5%A7%90%E5%A7%90%E2%80%9D%E5%8F%88%E6%9D%A5%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7716348951145840681",
+     "n": 5185423,
+     "d": ""
+    },
+    {
+     "t": "多家中小银行取消午休备战开门红",
+     "u": "https://www.toutiao.com/trending/7717229710966525503/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717229710966525503%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%B0%8F%E9%93%B6%E8%A1%8C%E5%8F%96%E6%B6%88%E5%8D%88%E4%BC%91%E5%A4%87%E6%88%98%E5%BC%80%E9%97%A8%E7%BA%A2%22%7D&rank=&style_id=40132&topic_id=7717229710966525503",
+     "n": 4691965,
+     "d": ""
+    },
+    {
+     "t": "多部门介入调查顺丰货到付款乱象",
+     "u": "https://www.toutiao.com/trending/7716033886627201060/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716033886627201060%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%9A%E9%83%A8%E9%97%A8%E4%BB%8B%E5%85%A5%E8%B0%83%E6%9F%A5%E9%A1%BA%E4%B8%B0%E8%B4%A7%E5%88%B0%E4%BB%98%E6%AC%BE%E4%B9%B1%E8%B1%A1%22%7D&rank=&style_id=40132&topic_id=7716033886627201060",
+     "n": 4245465,
+     "d": ""
+    },
+    {
+     "t": "加油站生意为何越来越冷清",
+     "u": "https://www.toutiao.com/trending/7716418958111129643/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716418958111129643%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8A%A0%E6%B2%B9%E7%AB%99%E7%94%9F%E6%84%8F%E4%B8%BA%E4%BD%95%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%86%B7%E6%B8%85%22%7D&rank=&style_id=40132&topic_id=7716418958111129643",
+     "n": 3841456,
+     "d": ""
+    },
+    {
+     "t": "普京为何不想赴特朗普G20之邀",
+     "u": "https://www.toutiao.com/trending/7717300245427654195/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717300245427654195%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%99%AE%E4%BA%AC%E4%B8%BA%E4%BD%95%E4%B8%8D%E6%83%B3%E8%B5%B4%E7%89%B9%E6%9C%97%E6%99%AEG20%E4%B9%8B%E9%82%80%22%7D&rank=&style_id=40132&topic_id=7717300245427654195",
+     "n": 3475893,
+     "d": "interpretation"
+    },
+    {
+     "t": "流浪地球3发布首支片段",
+     "u": "https://www.toutiao.com/trending/7716907108012294207/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716907108012294207%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E5%8F%91%E5%B8%83%E9%A6%96%E6%94%AF%E7%89%87%E6%AE%B5%22%7D&rank=&style_id=40132&topic_id=7716907108012294207",
+     "n": 3145118,
+     "d": ""
+    },
+    {
+     "t": "舟山马拉松“喷水哥”被举报系惯犯",
+     "u": "https://www.toutiao.com/trending/7717205521020322330/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717205521020322330%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%88%9F%E5%B1%B1%E9%A9%AC%E6%8B%89%E6%9D%BE%E2%80%9C%E5%96%B7%E6%B0%B4%E5%93%A5%E2%80%9D%E8%A2%AB%E4%B8%BE%E6%8A%A5%E7%B3%BB%E6%83%AF%E7%8A%AF%22%7D&rank=&style_id=40132&topic_id=7717205521020322330",
+     "n": 2845820,
+     "d": ""
+    },
+    {
+     "t": "女孩丢了95元生活费到派出所求助",
+     "u": "https://www.toutiao.com/trending/7717116128201065010/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717116128201065010%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A5%B3%E5%AD%A9%E4%B8%A2%E4%BA%8695%E5%85%83%E7%94%9F%E6%B4%BB%E8%B4%B9%E5%88%B0%E6%B4%BE%E5%87%BA%E6%89%80%E6%B1%82%E5%8A%A9%22%7D&rank=&style_id=40132&topic_id=7717116128201065010",
+     "n": 2575005,
+     "d": ""
+    },
+    {
+     "t": "格力在珠海航展秀了什么底牌",
+     "u": "https://www.toutiao.com/trending/7714157102761132595/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%224%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714157102761132595%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%A0%BC%E5%8A%9B%E5%9C%A8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E7%A7%80%E4%BA%86%E4%BB%80%E4%B9%88%E5%BA%95%E7%89%8C%22%7D&rank=&style_id=40132&topic_id=7714157102761132595",
+     "n": 2329961,
+     "d": ""
+    },
+    {
+     "t": "美博主怒喷中国厨师遇害案凶手家长",
+     "u": "https://www.toutiao.com/trending/7716167973811093540/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716167973811093540%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%8D%9A%E4%B8%BB%E6%80%92%E5%96%B7%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E9%81%87%E5%AE%B3%E6%A1%88%E5%87%B6%E6%89%8B%E5%AE%B6%E9%95%BF%22%7D&rank=&style_id=40132&topic_id=7716167973811093540",
+     "n": 2108235,
+     "d": ""
+    },
+    {
+     "t": "28岁网约车司机起床时突发脑梗",
+     "u": "https://www.toutiao.com/trending/7714912041626812938/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714912041626812938%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2228%E5%B2%81%E7%BD%91%E7%BA%A6%E8%BD%A6%E5%8F%B8%E6%9C%BA%E8%B5%B7%E5%BA%8A%E6%97%B6%E7%AA%81%E5%8F%91%E8%84%91%E6%A2%97%22%7D&rank=&style_id=40132&topic_id=7714912041626812938",
+     "n": 1907610,
+     "d": ""
+    },
+    {
+     "t": "中国变压器产能全球第一有何意义",
+     "u": "https://www.toutiao.com/trending/7717252443557334547/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717252443557334547%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E5%8F%98%E5%8E%8B%E5%99%A8%E4%BA%A7%E8%83%BD%E5%85%A8%E7%90%83%E7%AC%AC%E4%B8%80%E6%9C%89%E4%BD%95%E6%84%8F%E4%B9%89%22%7D&rank=&style_id=40132&topic_id=7717252443557334547",
+     "n": 1726077,
+     "d": ""
+    },
+    {
+     "t": "印度关注中国亮出“无人机终结者”",
+     "u": "https://www.toutiao.com/trending/7717143653533696538/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717143653533696538%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%B0%E5%BA%A6%E5%85%B3%E6%B3%A8%E4%B8%AD%E5%9B%BD%E4%BA%AE%E5%87%BA%E2%80%9C%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%BB%88%E7%BB%93%E8%80%85%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7717143653533696538",
+     "n": 1561819,
+     "d": ""
+    },
+    {
+     "t": "羽绒服价格为何没随鸭绒价格下降",
+     "u": "https://www.toutiao.com/trending/7717255535749254707/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717255535749254707%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%BD%E7%BB%92%E6%9C%8D%E4%BB%B7%E6%A0%BC%E4%B8%BA%E4%BD%95%E6%B2%A1%E9%9A%8F%E9%B8%AD%E7%BB%92%E4%BB%B7%E6%A0%BC%E4%B8%8B%E9%99%8D%22%7D&rank=&style_id=40132&topic_id=7717255535749254707",
+     "n": 1413192,
+     "d": ""
+    },
+    {
+     "t": "彩虹‑9可打击超1万公里目标",
+     "u": "https://www.toutiao.com/trending/7717139787157045798/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717139787157045798%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%BD%A9%E8%99%B9%E2%80%919%E5%8F%AF%E6%89%93%E5%87%BB%E8%B6%851%E4%B8%87%E5%85%AC%E9%87%8C%E7%9B%AE%E6%A0%87%22%7D&rank=&style_id=40132&topic_id=7717139787157045798",
+     "n": 1278709,
+     "d": ""
+    },
+    {
+     "t": "比亚迪销量为何不断创新高",
+     "u": "https://www.toutiao.com/trending/7711899148966527539/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227711899148966527539%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AF%94%E4%BA%9A%E8%BF%AA%E9%94%80%E9%87%8F%E4%B8%BA%E4%BD%95%E4%B8%8D%E6%96%AD%E5%88%9B%E6%96%B0%E9%AB%98%22%7D&rank=&style_id=40132&topic_id=7711899148966527539",
+     "n": 1157024,
+     "d": ""
+    },
+    {
+     "t": "特朗普的“相扑手”宣布走人",
+     "u": "https://www.toutiao.com/trending/7717299044413869604/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717299044413869604%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E2%80%9C%E7%9B%B8%E6%89%91%E6%89%8B%E2%80%9D%E5%AE%A3%E5%B8%83%E8%B5%B0%E4%BA%BA%22%7D&rank=&style_id=40132&topic_id=7717299044413869604",
+     "n": 1046918,
+     "d": ""
+    },
+    {
+     "t": "美媒评中国厨师遇害案",
+     "u": "https://www.toutiao.com/trending/7717291813547019812/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717291813547019812%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%AA%92%E8%AF%84%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E9%81%87%E5%AE%B3%E6%A1%88%22%7D&rank=&style_id=40132&topic_id=7717291813547019812",
+     "n": 947291,
+     "d": ""
+    },
+    {
+     "t": "莎头组合把对手打笑了",
+     "u": "https://www.toutiao.com/trending/7716527587430481958/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716527587430481958%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8E%8E%E5%A4%B4%E7%BB%84%E5%90%88%E6%8A%8A%E5%AF%B9%E6%89%8B%E6%89%93%E7%AC%91%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7716527587430481958",
+     "n": 857144,
+     "d": ""
+    },
+    {
+     "t": "佟丽娅儿子朵朵减肥成功",
+     "u": "https://www.toutiao.com/trending/7717134189829685787/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717134189829685787%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BD%9F%E4%B8%BD%E5%A8%85%E5%84%BF%E5%AD%90%E6%9C%B5%E6%9C%B5%E5%87%8F%E8%82%A5%E6%88%90%E5%8A%9F%22%7D&rank=&style_id=40132&topic_id=7717134189829685787",
+     "n": 775576,
+     "d": ""
+    },
+    {
+     "t": "女儿让孙俪表演甄嬛眼神",
+     "u": "https://www.toutiao.com/trending/7716205493114535986/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716205493114535986%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A5%B3%E5%84%BF%E8%AE%A9%E5%AD%99%E4%BF%AA%E8%A1%A8%E6%BC%94%E7%94%84%E5%AC%9B%E7%9C%BC%E7%A5%9E%22%7D&rank=&style_id=40132&topic_id=7716205493114535986",
+     "n": 701770,
+     "d": ""
+    },
+    {
+     "t": "网易云回应下架污蔑梁杰财的歌手作品",
+     "u": "https://www.toutiao.com/trending/7717191492075389467/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717191492075389467%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BD%91%E6%98%93%E4%BA%91%E5%9B%9E%E5%BA%94%E4%B8%8B%E6%9E%B6%E6%B1%A1%E8%94%91%E6%A2%81%E6%9D%B0%E8%B4%A2%E7%9A%84%E6%AD%8C%E6%89%8B%E4%BD%9C%E5%93%81%22%7D&rank=&style_id=40132&topic_id=7717191492075389467",
+     "n": 634988,
+     "d": ""
+    },
+    {
+     "t": "农历十一月为何叫冬月",
+     "u": "https://www.toutiao.com/trending/7716894656173097014/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716894656173097014%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%86%9C%E5%8E%86%E5%8D%81%E4%B8%80%E6%9C%88%E4%B8%BA%E4%BD%95%E5%8F%AB%E5%86%AC%E6%9C%88%22%7D&rank=&style_id=40132&topic_id=7716894656173097014",
+     "n": 574561,
+     "d": ""
+    },
+    {
+     "t": "《甄嬛传》胧月公主扮演者近照曝光",
+     "u": "https://www.toutiao.com/trending/7717057224598503987/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717057224598503987%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E3%80%8A%E7%94%84%E5%AC%9B%E4%BC%A0%E3%80%8B%E8%83%A7%E6%9C%88%E5%85%AC%E4%B8%BB%E6%89%AE%E6%BC%94%E8%80%85%E8%BF%91%E7%85%A7%E6%9B%9D%E5%85%89%22%7D&rank=&style_id=40132&topic_id=7717057224598503987",
+     "n": 519884,
+     "d": ""
+    },
+    {
+     "t": "美众院议员集体为遇害中国厨师默哀",
+     "u": "https://www.toutiao.com/trending/7717188458196028955/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717188458196028955%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E4%BC%97%E9%99%A2%E8%AE%AE%E5%91%98%E9%9B%86%E4%BD%93%E4%B8%BA%E9%81%87%E5%AE%B3%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E9%BB%98%E5%93%80%22%7D&rank=&style_id=40132&topic_id=7717188458196028955",
+     "n": 470411,
+     "d": ""
+    },
+    {
+     "t": "比亚迪天神之眼不收额外费用",
+     "u": "https://www.toutiao.com/trending/7716414156043288614/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716414156043288614%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%A4%A9%E7%A5%9E%E4%B9%8B%E7%9C%BC%E4%B8%8D%E6%94%B6%E9%A2%9D%E5%A4%96%E8%B4%B9%E7%94%A8%22%7D&rank=&style_id=40132&topic_id=7716414156043288614",
+     "n": 425645,
+     "d": ""
+    },
+    {
+     "t": "四家国有大行合计A股派现549.45亿元",
+     "u": "https://www.toutiao.com/trending/7716800946345132595/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716800946345132595%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%9B%E5%AE%B6%E5%9B%BD%E6%9C%89%E5%A4%A7%E8%A1%8C%E5%90%88%E8%AE%A1A%E8%82%A1%E6%B4%BE%E7%8E%B0549.45%E4%BA%BF%E5%85%83%22%7D&rank=&style_id=40132&topic_id=7716800946345132595",
+     "n": 385139,
+     "d": ""
+    },
+    {
+     "t": "嫣然天使儿童医院与房东达成和解",
+     "u": "https://www.toutiao.com/trending/7717252701155344923/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717252701155344923%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AB%A3%E7%84%B6%E5%A4%A9%E4%BD%BF%E5%84%BF%E7%AB%A5%E5%8C%BB%E9%99%A2%E4%B8%8E%E6%88%BF%E4%B8%9C%E8%BE%BE%E6%88%90%E5%92%8C%E8%A7%A3%22%7D&rank=&style_id=40132&topic_id=7717252701155344923",
+     "n": 348489,
+     "d": ""
+    },
+    {
+     "t": "游客出山路上偶遇野狼捕猎小鹿",
+     "u": "https://www.toutiao.com/trending/7717206511084143154/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717206511084143154%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B8%B8%E5%AE%A2%E5%87%BA%E5%B1%B1%E8%B7%AF%E4%B8%8A%E5%81%B6%E9%81%87%E9%87%8E%E7%8B%BC%E6%8D%95%E7%8C%8E%E5%B0%8F%E9%B9%BF%22%7D&rank=&style_id=40132&topic_id=7717206511084143154",
+     "n": 315325,
+     "d": ""
+    },
+    {
+     "t": "媒体：工业废渣不能“拿来就用”",
+     "u": "https://www.toutiao.com/trending/7716284094568759306/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716284094568759306%22%2C%22hot_board_impr_id%22%3A%222026121004374528FA2E81D61605FA0E1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AA%92%E4%BD%93%EF%BC%9A%E5%B7%A5%E4%B8%9A%E5%BA%9F%E6%B8%A3%E4%B8%8D%E8%83%BD%E2%80%9C%E6%8B%BF%E6%9D%A5%E5%B0%B1%E7%94%A8%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7716284094568759306",
+     "n": 285318,
+     "d": ""
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "zhihu",
+   "name": "知乎热榜",
+   "sub": "综合",
+   "region": "cn",
+   "home": "https://www.zhihu.com/hot",
+   "unit": "",
+   "items": [
+    {
+     "t": "如何看待虎牙因提供含有危害社会公德内容的网络表演，被没收违法所得587.5元、并处罚款2万元？",
+     "u": "https://www.zhihu.com/question/2113330070840525616",
+     "n": 4810000,
+     "d": "481 万热度"
+    },
+    {
+     "t": "女子购「2 大 1 小」自助餐套餐被告知限 0.6 米以下儿童，这合理吗？这算文字游戏吗？",
+     "u": "https://www.zhihu.com/question/2113638702958244282",
+     "n": 3220000,
+     "d": "322 万热度"
+    },
+    {
+     "t": "河南滑县学生多盛一碗饭被指重大违纪，教育局通报系教师表述不当，涉事教师已调离，如何看待此次处理结果？",
+     "u": "https://www.zhihu.com/question/2113782904920739994",
+     "n": 3160000,
+     "d": "316 万热度"
+    },
+    {
+     "t": "如何评价 2026 年 12 月 9 日电影《流浪地球3》主创团队发布首支片段【蚂蚁】？",
+     "u": "https://www.zhihu.com/question/2113943134354806431",
+     "n": 1820000,
+     "d": "182 万热度"
+    },
+    {
+     "t": "中戏演员称自己能十分钟脱稿表演、反季节穿甲拍戏，但片酬一天600实在没法接，这个价格是高了还是低了？",
+     "u": "https://www.zhihu.com/question/2112142056915329102",
+     "n": 1770000,
+     "d": "177 万热度"
+    },
+    {
+     "t": "12月7日中央政治局会议释放了哪些信号？对普通人有何影响？",
+     "u": "https://www.zhihu.com/question/2113292723277120243",
+     "n": 1670000,
+     "d": "167 万热度"
+    },
+    {
+     "t": "中国电信发布星辰大模型 Xing4.1-Preview，全栈国产化训练有哪些亮点？",
+     "u": "https://www.zhihu.com/question/2113239430312076850",
+     "n": 1530000,
+     "d": "153 万热度"
+    },
+    {
+     "t": "湖南一男子凌晨躺卧小区，保洁两次询问遭拒，男子后因自身疾病离世，家属索赔34万被法院驳回，如何解读？",
+     "u": "https://www.zhihu.com/question/2112229342038325106",
+     "n": 1480000,
+     "d": "148 万热度"
+    },
+    {
+     "t": "闹天空时，神仙打不过孙悟空；取经路上，孙悟空打不过妖怪。到底是神仙放水了？还是孙悟空放水了?",
+     "u": "https://www.zhihu.com/question/1922202699388138758",
+     "n": 1480000,
+     "d": "148 万热度"
+    },
+    {
+     "t": "公司聚餐，大家一起给领导敬酒，悄悄把酒杯里的酒倒了被领导看见，影响大吗？",
+     "u": "https://www.zhihu.com/question/10733111722",
+     "n": 1480000,
+     "d": "148 万热度"
+    },
+    {
+     "t": "特朗普称梁杰财遇害案有录像为证，不需要什么调查，有道理吗？本案调查的流程是怎样的？",
+     "u": "https://www.zhihu.com/question/2113972215268107430",
+     "n": 1480000,
+     "d": "148 万热度"
+    },
+    {
+     "t": "受珠海华发影响，城投债发行规模跌至近 10 年最低，如何看待珠海华发的近况？",
+     "u": "https://www.zhihu.com/question/2113935086961947908",
+     "n": 1480000,
+     "d": "148 万热度"
+    },
+    {
+     "t": "明明手机很无聊，却还是忍不住刷来刷去，这是为什么？",
+     "u": "https://www.zhihu.com/question/53362344",
+     "n": 1480000,
+     "d": "148 万热度"
+    },
+    {
+     "t": "小米任命原特斯拉高管孔艳双负责零售运营，意味着啥？加上此前加入的宋钢，小米为何持续引进特斯拉核心高管？",
+     "u": "https://www.zhihu.com/question/2113927611986605432",
+     "n": 1440000,
+     "d": "144 万热度"
+    },
+    {
+     "t": "腾讯音乐被曝流失 6400 万月活，是真的吗？为啥用户流失了这么多？",
+     "u": "https://www.zhihu.com/question/2113732610417504694",
+     "n": 1380000,
+     "d": "138 万热度"
+    },
+    {
+     "t": "于东来称「35岁前心眼小，35岁后为自己、国家和社会努力」，为啥前后这么大改变？35岁真是分水岭吗？",
+     "u": "https://www.zhihu.com/question/2113304877782849152",
+     "n": 1380000,
+     "d": "138 万热度"
+    },
+    {
+     "t": "如何看待《富爸爸穷爸爸》作者罗伯特·清崎发出警告称「英伟达恐成首个倒下的 AI 巨头」？",
+     "u": "https://www.zhihu.com/question/2113933189555283674",
+     "n": 1310000,
+     "d": "131 万热度"
+    },
+    {
+     "t": "曝iPhone 18系列销量约为5个国产旗舰系列总和的3.1倍，榜单有参考性吗？背后的原因是什么？",
+     "u": "https://www.zhihu.com/question/2113098347644973750",
+     "n": 1260000,
+     "d": "126 万热度"
+    },
+    {
+     "t": "卫健委称福建三明医改后医生平均薪资翻倍，是真的吗？医生年薪制这么香吗？",
+     "u": "https://www.zhihu.com/question/2113197241129346596",
+     "n": 1210000,
+     "d": "121 万热度"
+    },
+    {
+     "t": "乌克兰即使赢了能得到什么？",
+     "u": "https://www.zhihu.com/question/2113995332346451773",
+     "n": 1110000,
+     "d": "111 万热度"
+    },
+    {
+     "t": "数码博主王自如称头等舱第一排几乎人手一台 iPhoneDuo，该观察参考价值有多大？",
+     "u": "https://www.zhihu.com/question/2112631423416940067",
+     "n": 1050000,
+     "d": "105 万热度"
+    },
+    {
+     "t": "中国黄金储备跃居全球第三，黄金占总储备比例仅 8%，后续继续增持的考量是什么？",
+     "u": "https://www.zhihu.com/question/2113653755526829786",
+     "n": 990000,
+     "d": "99 万热度"
+    },
+    {
+     "t": "剧版《哈利·波特》发布终极预告 12 月 25 日开播，你看好这部剧集的故事还原度吗？",
+     "u": "https://www.zhihu.com/question/2113853471518615123",
+     "n": 940000,
+     "d": "94 万热度"
+    },
+    {
+     "t": "如何看待数学领域被 AI 攻克？",
+     "u": "https://www.zhihu.com/question/2112863561722632056",
+     "n": 830000,
+     "d": "83 万热度"
+    },
+    {
+     "t": "妻儿因木桥断裂坠河离世，丈夫称木桥存在管理过失，当地表示已履行警示职责，政府无责，这个说法站得住脚吗？",
+     "u": "https://www.zhihu.com/question/2111866023108526196",
+     "n": 790000,
+     "d": "79 万热度"
+    },
+    {
+     "t": "为什么大家会抗拒AI写出来的文章？",
+     "u": "https://www.zhihu.com/question/2097099946616944430",
+     "n": 750000,
+     "d": "75 万热度"
+    },
+    {
+     "t": "Corrádi–Kátai 猜想被发起「哥猜项目」的答主们一起形式化证明，如何理解这种协作的意义？",
+     "u": "https://www.zhihu.com/question/2113745664840679634",
+     "n": 740000,
+     "d": "74 万热度"
+    },
+    {
+     "t": "有哪些小众蔬菜，是好吃的？",
+     "u": "https://www.zhihu.com/question/2112262895417544986",
+     "n": 730000,
+     "d": "73 万热度"
+    },
+    {
+     "t": "华人厨师梁杰财的去世能推动美国社会正视长久以来在美华裔的生存境遇问题吗？",
+     "u": "https://www.zhihu.com/question/2113686834001863335",
+     "n": 720000,
+     "d": "72 万热度"
+    },
+    {
+     "t": "现代游戏设计是否忽视了休闲玩家的真实需求？",
+     "u": "https://www.zhihu.com/question/1960641768878997798",
+     "n": 690000,
+     "d": "69 万热度"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "bili",
+   "name": "B 站热门",
+   "sub": "综合榜",
+   "region": "cn",
+   "home": "https://www.bilibili.com/v/popular/rank/all",
+   "unit": " 播放",
+   "items": [
+    {
+     "t": "《无限大》游戏内容介绍",
+     "u": "https://www.bilibili.com/video/BV1QWkXzdEAe",
+     "n": 8532424,
+     "d": "无限大"
+    },
+    {
+     "t": "被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】",
+     "u": "https://www.bilibili.com/video/BV1YvkSzDENs",
+     "n": 1352469,
+     "d": "至冬zhidong"
+    },
+    {
+     "t": "沈腾·斯内普在霍格沃茨的第一堂课",
+     "u": "https://www.bilibili.com/video/BV1uPCvzzEGC",
+     "n": 2332071,
+     "d": "岩罗Crv"
+    },
+    {
+     "t": "卷！接着卷！",
+     "u": "https://www.bilibili.com/video/BV1DvCMzYEjq",
+     "n": 3486801,
+     "d": "十五的月亮廿九圆"
+    },
+    {
+     "t": "行吧",
+     "u": "https://www.bilibili.com/video/BV1TACczGEoD",
+     "n": 3219883,
+     "d": "俊俊和朗朗"
+    },
+    {
+     "t": "《归环》「再日谈测试」招募实机PV",
+     "u": "https://www.bilibili.com/video/BV1gE1Wz7EwV",
+     "n": 6463760,
+     "d": "归环"
+    },
+    {
+     "t": "网络热传生物鉴定 第66期",
+     "u": "https://www.bilibili.com/video/BV1sF1rzWERJ",
+     "n": 4139261,
+     "d": "无穷小亮的科普日常"
+    },
+    {
+     "t": "《原神》特别公益行动纪录短片-「信」",
+     "u": "https://www.bilibili.com/video/BV1vjkXzhEKC",
+     "n": 1001217,
+     "d": "原神"
+    },
+    {
+     "t": "全南罐车偷排调查：从广东到江西，废液进了村旁的河，绿水青山不该这样被毁",
+     "u": "https://www.bilibili.com/video/BV1SqkfzgELV",
+     "n": 1636854,
+     "d": "渔猎齐哥"
+    },
+    {
+     "t": "【流浪地球3丨「蚂蚁」片段】「蚂蚁」搬家了，我们春节见！",
+     "u": "https://www.bilibili.com/video/BV16XChzJEDN",
+     "n": 1627144,
+     "d": "电影流浪地球"
+    },
+    {
+     "t": "《阴阳师》刻世命CG丨命局无归（CV：小野友树）",
+     "u": "https://www.bilibili.com/video/BV11hkDzGEZG",
+     "n": 2022695,
+     "d": "网易阴阳师手游"
+    },
+    {
+     "t": "《无限速》首曝PV&实机演示 | 飞驰！极光坠落之前",
+     "u": "https://www.bilibili.com/video/BV1eh1oz7ETt",
+     "n": 3515548,
+     "d": "无限速官方"
+    },
+    {
+     "t": "【扎啤小镇】我的世界以村民的的视角看玩家，玩家会不会很奇怪？",
+     "u": "https://www.bilibili.com/video/BV1WGkSziEtC",
+     "n": 2656565,
+     "d": "宁兴ag"
+    },
+    {
+     "t": "大牙|| 肖四马原分析题精讲带背，一听你就会！",
+     "u": "https://www.bilibili.com/video/BV1vHCMzGE8P",
+     "n": 1797719,
+     "d": "大牙考研"
+    },
+    {
+     "t": "提线木偶成精了，居然还能写毛笔字",
+     "u": "https://www.bilibili.com/video/BV193kUz7EL5",
+     "n": 2646357,
+     "d": "江寻千"
+    },
+    {
+     "t": "【自制ai动画】聊斋系列之《陆判》（上）",
+     "u": "https://www.bilibili.com/video/BV15ikQzZET6",
+     "n": 1955200,
+     "d": "古卷残灯"
+    },
+    {
+     "t": "这个建筑花了我生命中的7秒",
+     "u": "https://www.bilibili.com/video/BV1W3kSzTE4c",
+     "n": 2742691,
+     "d": "Go1denApple"
+    },
+    {
+     "t": "是你 我才幸福 有你 才叫我们",
+     "u": "https://www.bilibili.com/video/BV1uLCuzKEq5",
+     "n": 1839743,
+     "d": "李默ovo"
+    },
+    {
+     "t": "麻了英国想公投入欧",
+     "u": "https://www.bilibili.com/video/BV1JMkRzyEjW",
+     "n": 2018204,
+     "d": "燕三嘤嘤嘤"
+    },
+    {
+     "t": "用一台电脑开网吧！32人一机大挑战！",
+     "u": "https://www.bilibili.com/video/BV1rXkfzFE9K",
+     "n": 1854687,
+     "d": "极客湾Geekerwan"
+    },
+    {
+     "t": "我的中文还可以吧?",
+     "u": "https://www.bilibili.com/video/BV19RkDzdERE",
+     "n": 3450795,
+     "d": "ishowspeedsui"
+    },
+    {
+     "t": "最废命的行业 捕蟹人！月薪10万美金 却没人敢干《恶海捕蟹记》",
+     "u": "https://www.bilibili.com/video/BV1XbCMzqEp5",
+     "n": 2499719,
+     "d": "沫子瞪片"
+    },
+    {
+     "t": "二十年前的儿童饮料广告，背后竟然隐藏着....",
+     "u": "https://www.bilibili.com/video/BV1k5kSzNEyh",
+     "n": 2346444,
+     "d": "某幻君"
+    },
+    {
+     "t": "不阴",
+     "u": "https://www.bilibili.com/video/BV187C3zkECh",
+     "n": 1583378,
+     "d": "捷度的镖"
+    },
+    {
+     "t": "《赛博飞升》",
+     "u": "https://www.bilibili.com/video/BV1k5CGzYERa",
+     "n": 2435627,
+     "d": "伤心欲茄222"
+    },
+    {
+     "t": "去了一趟杭州。",
+     "u": "https://www.bilibili.com/video/BV1BUCiztE9z",
+     "n": 1084231,
+     "d": "影视飓风"
+    },
+    {
+     "t": "香菇滑鸡焖饭！巨好吃，滑嫩q弹～又简单(〃'▽'〃)",
+     "u": "https://www.bilibili.com/video/BV1jxkSzoEf1",
+     "n": 1525540,
+     "d": "丽丽教做菜-"
+    },
+    {
+     "t": "考研政治一页纸（2小时速成选择）",
+     "u": "https://www.bilibili.com/video/BV1Vkk9zaEjG",
+     "n": 624623,
+     "d": "澄潇宇"
+    },
+    {
+     "t": "67宿舍校园跑没跑完，这下惨了",
+     "u": "https://www.bilibili.com/video/BV1kNCKzLERT",
+     "n": 2756149,
+     "d": "小猪P_"
+    },
+    {
+     "t": "你 到 底 有 几 个 妈 妈？！",
+     "u": "https://www.bilibili.com/video/BV1cWCNz5EdF",
+     "n": 1861516,
+     "d": "Syoyo-"
+    },
+    {
+     "t": "陈翔六点半：有人卖炒饭，有人在“炒饭”",
+     "u": "https://www.bilibili.com/video/BV14mkSzkEJf",
+     "n": 4375961,
+     "d": "陈翔六点半"
+    },
+    {
+     "t": "和孤独症孩子一起画画，画完后我惊呆了",
+     "u": "https://www.bilibili.com/video/BV11tkUziEuj",
+     "n": 2052146,
+     "d": "拉宏桑"
+    },
+    {
+     "t": "“会不会有点隐晦了”",
+     "u": "https://www.bilibili.com/video/BV1ssCuzFEBf",
+     "n": 1484203,
+     "d": "-柠萌菌-"
+    },
+    {
+     "t": "教你如何做美食適合大家一起吃",
+     "u": "https://www.bilibili.com/video/BV15wCTzTEwU",
+     "n": 1498412,
+     "d": "台灣館長"
+    },
+    {
+     "t": "“原来十几年前的动画，就说过纯爱是无敌的！”",
+     "u": "https://www.bilibili.com/video/BV1EKkXzME6W",
+     "n": 1203168,
+     "d": "向明燃剪"
+    },
+    {
+     "t": "逆天中式家长对线浙大教授，窒息中式恐怖rap险些逼疯教授？绝望的中式教育！",
+     "u": "https://www.bilibili.com/video/BV1oCC3z9E6x",
+     "n": 714200,
+     "d": "bbb三狼"
+    },
+    {
+     "t": "联合国维和部队作战口粮",
+     "u": "https://www.bilibili.com/video/BV1YqCGzmEww",
+     "n": 1523322,
+     "d": "杀心成焚酱"
+    },
+    {
+     "t": "多 动 症 王 子 2.0",
+     "u": "https://www.bilibili.com/video/BV1ZYCNzTEVn",
+     "n": 2492093,
+     "d": "這麽熊"
+    },
+    {
+     "t": "终于抵达世界尽头，带猫在北极格陵兰岛体验冰川航行",
+     "u": "https://www.bilibili.com/video/BV1BLkezEESU",
+     "n": 1191505,
+     "d": "海棠_HaiTang-"
+    },
+    {
+     "t": "好朋友见面来一段这个，真是通透啊~",
+     "u": "https://www.bilibili.com/video/BV1nHkQzMES4",
+     "n": 2615924,
+     "d": "颀三73"
+    },
+    {
+     "t": "法官法庭安抚凶手 总统怒斥禽兽 亚裔怒火终点燃",
+     "u": "https://www.bilibili.com/video/BV1CaCFzYEbj",
+     "n": 1475631,
+     "d": "波士顿圆脸"
+    },
+    {
+     "t": "【阿哈巨献】史上最御VS现代最御，所以是振宇赢了！",
+     "u": "https://www.bilibili.com/video/BV1LtkSzxEiE",
+     "n": 1036957,
+     "d": "卷心的青菜"
+    },
+    {
+     "t": "迪迦×诺亚～我们天下第一好！【手搓定格动画】",
+     "u": "https://www.bilibili.com/video/BV1QdkUz7E1C",
+     "n": 1412216,
+     "d": "一帧动漫"
+    },
+    {
+     "t": "当山东话说唱遇到山东炒鸡——《勾芡的炒鸡》【新世代音乐人】",
+     "u": "https://www.bilibili.com/video/BV1nkCwzeE8W",
+     "n": 3228403,
+     "d": "小思孩子啊"
+    },
+    {
+     "t": "突发战争时，被子弹击中该如何自救？",
+     "u": "https://www.bilibili.com/video/BV17tkQzPEMZ",
+     "n": 277218,
+     "d": "法点通"
+    },
+    {
+     "t": "琪亚娜，生日快乐！",
+     "u": "https://www.bilibili.com/video/BV1DVkxzmEy5",
+     "n": 433108,
+     "d": "崩坏3第一偶像爱酱"
+    },
+    {
+     "t": "盯着也能被偷光？小偷到底是怎么得手的？",
+     "u": "https://www.bilibili.com/video/BV12FCMz4EsD",
+     "n": 4616163,
+     "d": "亿点点不一样"
+    },
+    {
+     "t": "G.E.M.邓紫棋【任天堂】MV（官方｜4K超清）",
+     "u": "https://www.bilibili.com/video/BV1W3CGziEyk",
+     "n": 1295960,
+     "d": "GEM鄧紫棋"
+    },
+    {
+     "t": "大肥鱼：“被气泡顶到了……嗝儿～”",
+     "u": "https://www.bilibili.com/video/BV11MkSzuEii",
+     "n": 1038896,
+     "d": "Yukyra"
+    },
+    {
+     "t": "日月双轮弹指改，“扎啤”二字逐家寻",
+     "u": "https://www.bilibili.com/video/BV1BxCcz4EXR",
+     "n": 667011,
+     "d": "绘梦的Aigc"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "sspai",
+   "name": "少数派",
+   "sub": "最新",
+   "region": "cn",
+   "home": "https://sspai.com/",
+   "unit": "",
+   "items": [
+    {
+     "t": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+     "u": "https://sspai.com/post/120244",
+     "n": 0,
+     "d": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起"
+    },
+    {
+     "t": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+     "u": "https://sspai.com/post/120224",
+     "n": 0,
+     "d": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」"
+    },
+    {
+     "t": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+     "u": "https://sspai.com/post/120073",
+     "n": 0,
+     "d": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思"
+    },
+    {
+     "t": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+     "u": "https://sspai.com/post/120249",
+     "n": 0,
+     "d": "北京试点智驾专属车险，魅族发布魅蓝 30 等。"
+    },
+    {
+     "t": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+     "u": "https://sspai.com/post/120201",
+     "n": 0,
+     "d": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因"
+    },
+    {
+     "t": "我的 2026 年度好物",
+     "u": "https://sspai.com/post/120162",
+     "n": 0,
+     "d": "完美的商品并不存在。"
+    },
+    {
+     "t": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+     "u": "https://sspai.com/post/120065",
+     "n": 0,
+     "d": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思"
+    },
+    {
+     "t": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+     "u": "https://sspai.com/post/120177",
+     "n": 0,
+     "d": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸"
+    },
+    {
+     "t": "派评 | 近期值得关注的 App",
+     "u": "https://sspai.com/post/120157",
+     "n": 0,
+     "d": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀"
+    },
+    {
+     "t": "工作多年后，还有必要再读一个硕士吗？",
+     "u": "https://sspai.com/post/120120",
+     "n": 0,
+     "d": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "woshipm-daily",
+   "name": "人人都是产品经理",
+   "sub": "日榜",
+   "region": "cn",
+   "home": "https://www.woshipm.com/",
+   "unit": " 分",
+   "items": [
+    {
+     "t": "AI产品经理成长指南.pdf",
+     "u": "https://www.woshipm.com/?p=6493994",
+     "n": 849,
+     "d": "最近"
+    },
+    {
+     "t": "字节、阿里前员工做了个 AI 陪伴 App，不到50万日活，月收入却超千万美元",
+     "u": "https://www.woshipm.com/?p=6507050",
+     "n": 549,
+     "d": "1天前"
+    },
+    {
+     "t": "豆包，又找到了一条赚钱路子？",
+     "u": "https://www.woshipm.com/?p=6507123",
+     "n": 401,
+     "d": "1天前"
+    },
+    {
+     "t": "Coze、Dify、阿里百炼、N8N、Maxkb、Fastgpt 有什么区别和联系？",
+     "u": "https://www.woshipm.com/?p=6258793",
+     "n": 383,
+     "d": "最近"
+    },
+    {
+     "t": "我才不是大肥鱼——一个B站直播弹幕助手的诞生",
+     "u": "https://www.woshipm.com/?p=6507119",
+     "n": 378,
+     "d": "1天前"
+    },
+    {
+     "t": "WorkBuddy被反超？AI办公Agent的真相在这里",
+     "u": "https://www.woshipm.com/?p=6506967",
+     "n": 336,
+     "d": "1天前"
+    },
+    {
+     "t": "Sam Altman对话a16z：我们正站在奇点前夜，AI该以什么速度自我进化？",
+     "u": "https://www.woshipm.com/?p=6506961",
+     "n": 316,
+     "d": "1天前"
+    },
+    {
+     "t": "别再对AI下死命令了，试试\"松弛式协作\"",
+     "u": "https://www.woshipm.com/?p=6507077",
+     "n": 311,
+     "d": "1天前"
+    },
+    {
+     "t": "2026营销Agent盘点：前两层杀成红海，第三层几乎空仓，这家公司靠出单分账四个月ARR破千万",
+     "u": "https://www.woshipm.com/?p=6506957",
+     "n": 310,
+     "d": "1天前"
+    },
+    {
+     "t": "短剧的尽头是包饺子？广电总局连发两份声明，把短剧分成4档！",
+     "u": "https://www.woshipm.com/?p=6506965",
+     "n": 306,
+     "d": "1天前"
+    },
+    {
+     "t": "字节不再以APP为单位思考",
+     "u": "https://www.woshipm.com/?p=6507288",
+     "n": 297,
+     "d": "13小时前"
+    },
+    {
+     "t": "Claude封锁国产算力，中国开源AI却已反向拿下美国市场",
+     "u": "https://www.woshipm.com/?p=6507054",
+     "n": 295,
+     "d": "1天前"
+    },
+    {
+     "t": "中国模型全部跌出前10，中美的AI差距又拉大了？",
+     "u": "https://www.woshipm.com/?p=6507534",
+     "n": 281,
+     "d": "7小时前"
+    },
+    {
+     "t": "大周期向上，小周期出清：具身智能进入“分化元年”",
+     "u": "https://www.woshipm.com/?p=6506969",
+     "n": 280,
+     "d": "1天前"
+    },
+    {
+     "t": "财务司库的产品化重构：AI驱动的端到端资金事件模型",
+     "u": "https://www.woshipm.com/?p=6506971",
+     "n": 257,
+     "d": "1天前"
+    },
+    {
+     "t": "4万字WorkBuddy完全攻略（最新版，建议收藏！）",
+     "u": "https://www.woshipm.com/?p=6502933",
+     "n": 247,
+     "d": "最近"
+    },
+    {
+     "t": "一家很少有人知道的北京公司，靠睡觉、健身和生活习惯，做出了5000万美元的年流水",
+     "u": "https://www.woshipm.com/?p=6507711",
+     "n": 238,
+     "d": "6小时前"
+    },
+    {
+     "t": "字节，不再需要那么多小字节",
+     "u": "https://www.woshipm.com/?p=6507378",
+     "n": 236,
+     "d": "12小时前"
+    },
+    {
+     "t": "豆包，又找到了一条赚钱路子？",
+     "u": "https://www.woshipm.com/?p=6507472",
+     "n": 229,
+     "d": "11小时前"
+    },
+    {
+     "t": "腾讯科研版WorkBuddy：Arscal上线",
+     "u": "https://www.woshipm.com/?p=6507696",
+     "n": 228,
+     "d": "7小时前"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "woshipm-new",
+   "name": "人人都是产品经理",
+   "sub": "最新",
+   "region": "cn",
+   "home": "https://www.woshipm.com/",
+   "unit": "",
+   "items": [
+    {
+     "t": "一家很少有人知道的北京公司，靠睡觉、健身和生活习惯，做出了5000万美元的年流水",
+     "u": "https://www.woshipm.com/chuangye/6507711.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 08:31:24 +0000"
+    },
+    {
+     "t": "超长蛋挞、咒语糖葫芦、苹果糖，网红食品进入短视频化开发时代",
+     "u": "https://www.woshipm.com/marketing/6507393.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 08:22:04 +0000"
+    },
+    {
+     "t": "年前能挣钱的 4 种 AI 活",
+     "u": "https://www.woshipm.com/share/6507557.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 08:21:25 +0000"
+    },
+    {
+     "t": "被 Muse 折磨了好几轮才跑出来：做 AI 长视频，我总结的 4 个经验",
+     "u": "https://www.woshipm.com/ai/6507545.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 08:13:29 +0000"
+    },
+    {
+     "t": "40个问题，用这个Prompt让 AI 总结你这一年",
+     "u": "https://www.woshipm.com/ai/6507542.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 08:11:19 +0000"
+    },
+    {
+     "t": "单日下载量超10万登顶美国总榜和App Store，密友社交赛道又杀出了一匹黑马？",
+     "u": "https://www.woshipm.com/share/6507553.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 08:01:31 +0000"
+    },
+    {
+     "t": "Figma又更新了！可以直接在Codex中编辑画布，彻底解决了设计师的痛点！",
+     "u": "https://www.woshipm.com/ai/6507528.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 07:47:50 +0000"
+    },
+    {
+     "t": "阿里为什么要成立企业AI事业部？",
+     "u": "https://www.woshipm.com/ai/6507683.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 07:45:30 +0000"
+    },
+    {
+     "t": "MiniMax Code 今日开源：省 57% token、不绑定模型… 附技术报告解读",
+     "u": "https://www.woshipm.com/ai/6507688.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 07:31:39 +0000"
+    },
+    {
+     "t": "腾讯科研版WorkBuddy：Arscal上线",
+     "u": "https://www.woshipm.com/ai/6507696.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 07:30:21 +0000"
+    },
+    {
+     "t": "中国模型全部跌出前10，中美的AI差距又拉大了？",
+     "u": "https://www.woshipm.com/ai/6507534.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 07:28:03 +0000"
+    },
+    {
+     "t": "AI司库产品落地：从政策条款到系统能力",
+     "u": "https://www.woshipm.com/share/6507652.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 07:26:42 +0000"
+    },
+    {
+     "t": "从赛马到整合，为什么大厂越整合越乱？",
+     "u": "https://www.woshipm.com/share/6507679.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 07:26:31 +0000"
+    },
+    {
+     "t": "市场调研之父盖洛普：16条关于“人们对广告没兴趣”的广告起效法则",
+     "u": "https://www.woshipm.com/share/6507562.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 07:09:35 +0000"
+    },
+    {
+     "t": "WorkBuddy上线「截图提问」，好用到起飞",
+     "u": "https://www.woshipm.com/ai/6507526.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 07:05:20 +0000"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "juejin",
+   "name": "掘金",
+   "sub": "热榜",
+   "region": "cn",
+   "home": "https://juejin.cn/",
+   "unit": "",
+   "items": [
+    {
+     "t": "前端html转pdf分页问题终极解决方案，已开源",
+     "u": "https://juejin.cn/post/7716747988887453747",
+     "n": 1062,
+     "d": ""
+    },
+    {
+     "t": "写页面的人变少了，但前端并没有变简单：写在 2026 年末",
+     "u": "https://juejin.cn/post/7716419425365475354",
+     "n": 900,
+     "d": ""
+    },
+    {
+     "t": "IntelliJ IDEA卡成狗，OpenIdea或许是开发者的第二选择",
+     "u": "https://juejin.cn/post/7716491160890310694",
+     "n": 468,
+     "d": ""
+    },
+    {
+     "t": "又一个 Agent 工作台火了！统一管理 Codex、DeepSeek Harness，Antigravity 也能接入。",
+     "u": "https://juejin.cn/post/7716590387704676367",
+     "n": 432,
+     "d": ""
+    },
+    {
+     "t": "前端转产品经理的真实体验：薪资降了 30%",
+     "u": "https://juejin.cn/post/7716894272147423272",
+     "n": 414,
+     "d": ""
+    },
+    {
+     "t": "Flutter Debug 为什么这么吃内存？这个破问题终于有人看了",
+     "u": "https://juejin.cn/post/7716044056498323471",
+     "n": 405,
+     "d": ""
+    },
+    {
+     "t": "🤔改了个弹窗层级，却把悬浮球改“飞”了？",
+     "u": "https://juejin.cn/post/7716008835848814618",
+     "n": 396,
+     "d": ""
+    },
+    {
+     "t": "Google 提速：Android 18 Beta 1 来了",
+     "u": "https://juejin.cn/post/7716008835849158682",
+     "n": 387,
+     "d": ""
+    },
+    {
+     "t": "从 0 到 1 教你本地部署 Qwen4 35B-A3B",
+     "u": "https://juejin.cn/post/7716453038512652314",
+     "n": 342,
+     "d": ""
+    },
+    {
+     "t": "🎯 Prompt 里明明写了 “只输出 JSON” 为什么大模型还是总翻车？",
+     "u": "https://juejin.cn/post/7716471871487901711",
+     "n": 288,
+     "d": ""
+    },
+    {
+     "t": "3.3 万个 DSH 插件不知道装哪个？dsh-market-pro 让你聊着天就能选、能装",
+     "u": "https://juejin.cn/post/7716352192995065875",
+     "n": 288,
+     "d": ""
+    },
+    {
+     "t": "用 agent swarm 调度 20 个 codex 同时运行 rust 重写 sqlite 和 redis",
+     "u": "https://juejin.cn/post/7716808229380997147",
+     "n": 234,
+     "d": ""
+    },
+    {
+     "t": "opencode都下场做跨平台框架了，你还觉得AI时代应该搞原生吗",
+     "u": "https://juejin.cn/post/7716747650695282739",
+     "n": 234,
+     "d": ""
+    },
+    {
+     "t": "uni-app x 气泡菜单组件，还原微信同款气泡样式",
+     "u": "https://juejin.cn/post/7716044056498389007",
+     "n": 234,
+     "d": ""
+    },
+    {
+     "t": "30 分钟跑通，生产环境别翻车：Spring AI + DeepSeek 全栈 AI 客服实战",
+     "u": "https://juejin.cn/post/7716512074034217014",
+     "n": 225,
+     "d": ""
+    },
+    {
+     "t": "设计和开发全流程打通！纯用AI我搓了一个跨端APP",
+     "u": "https://juejin.cn/post/7716606322779127842",
+     "n": 207,
+     "d": ""
+    },
+    {
+     "t": "我们不再怀疑 AI 了，这才是最危险的信号",
+     "u": "https://juejin.cn/post/7716778077447045154",
+     "n": 198,
+     "d": ""
+    },
+    {
+     "t": "手把手上手 Orca：用一套开源工作台同时跑 Claude Code、Codex 与 Antigravity",
+     "u": "https://juejin.cn/post/7716495265452965915",
+     "n": 189,
+     "d": ""
+    },
+    {
+     "t": "为什么越来越多人用Apache Tika？",
+     "u": "https://juejin.cn/post/7716491538498371622",
+     "n": 189,
+     "d": ""
+    },
+    {
+     "t": "我让 AI 写了一个\"接口 Mock 生成器\"，后端没开发完前端就能联调，提前 2 天进入联调",
+     "u": "https://juejin.cn/post/7716429497763250185",
+     "n": 189,
+     "d": ""
+    },
+    {
+     "t": "MiniMax M4 为什么 2.74 万亿参数更省显卡：稀疏激活与 KV 缓存四层机制拆解",
+     "u": "https://juejin.cn/post/7715772843460788262",
+     "n": 171,
+     "d": ""
+    },
+    {
+     "t": "🔥🔥Agent 模式选对了吗！ReAct、Plan-and-Execute、Reflexion，选错了成本直接翻倍",
+     "u": "https://juejin.cn/post/7716496930676244521",
+     "n": 153,
+     "d": ""
+    },
+    {
+     "t": "本地部署 Qwen4-35B：详细部署方案与 196K 上下文实测",
+     "u": "https://juejin.cn/post/7715948353713520694",
+     "n": 153,
+     "d": ""
+    },
+    {
+     "t": "Android ProfilingManager ：一个 App 怎么把 ANR 降低 56%，P99 内存降低 35.5%？",
+     "u": "https://juejin.cn/post/7716813283810541568",
+     "n": 144,
+     "d": ""
+    },
+    {
+     "t": "让 AI 只听你说话：防旁人打断实战",
+     "u": "https://juejin.cn/post/7716606322779586594",
+     "n": 144,
+     "d": ""
+    },
+    {
+     "t": "我让 3 个 AI 写涨薪申请，好通过的版本少要了 1K",
+     "u": "https://juejin.cn/post/7716497307302428712",
+     "n": 144,
+     "d": ""
+    },
+    {
+     "t": "中医的“左升右降”到底是什么？我用 Three.js 把它做成了一个可点击的 3D 网页",
+     "u": "https://juejin.cn/post/7716352192995180563",
+     "n": 144,
+     "d": ""
+    },
+    {
+     "t": "ew-color-picker 2.0.27 发布：一次交互一个事件、可搜索的色板，以及完整的多语言支持",
+     "u": "https://juejin.cn/post/7716175879227424778",
+     "n": 144,
+     "d": ""
+    },
+    {
+     "t": "如果明天没有 AI 可用，我们还剩下什么？写给所有重度依赖 AI 的工程师们",
+     "u": "https://juejin.cn/post/7716606322780307490",
+     "n": 135,
+     "d": ""
+    },
+    {
+     "t": "AI 编程五种接法，交付和封号差远了",
+     "u": "https://juejin.cn/post/7716490579139870770",
+     "n": 126,
+     "d": ""
+    },
+    {
+     "t": "为什么你用 AI 开发的产品，总是一眼就能被看出来",
+     "u": "https://juejin.cn/post/7716498203596652586",
+     "n": 117,
+     "d": ""
+    },
+    {
+     "t": "原来 SwiftUI 曾经真有开源的念头 -- 肘子的 Swift 周报 #165",
+     "u": "https://juejin.cn/post/7716495265453899803",
+     "n": 117,
+     "d": ""
+    },
+    {
+     "t": "AI Office 遍地开花，却不敢用于生产？Opus 36 亿 token 实测 13 款编辑器的 Word 兼容性",
+     "u": "https://juejin.cn/post/7716491160890196006",
+     "n": 117,
+     "d": ""
+    },
+    {
+     "t": "一个中医用 Three.js 做了个能玩的 3D 天体模型，解开人体循环千年悖论",
+     "u": "https://juejin.cn/post/7716924329208512531",
+     "n": 108,
+     "d": ""
+    },
+    {
+     "t": "如何在 Carbon-based Coding 和 vibe coding 中寻找平衡？",
+     "u": "https://juejin.cn/post/7716753843430326315",
+     "n": 108,
+     "d": ""
+    },
+    {
+     "t": "零贴图、零建模！GitHub 宝藏项目收录 454 个程序化 Shader，从毛发到游戏特效全都有",
+     "u": "https://juejin.cn/post/7716471979986452506",
+     "n": 108,
+     "d": ""
+    },
+    {
+     "t": "JDK 25 + Spring Boot 4 虚拟线程实战：QPS 提升只是开始，真正的硬骨头在 MySQL、Redis 和限流",
+     "u": "https://juejin.cn/post/7716443916244877375",
+     "n": 108,
+     "d": ""
+    },
+    {
+     "t": "苹果又给开发者挖坑：内购商品不再显示“元数据丢失”",
+     "u": "https://juejin.cn/post/7716498203596308522",
+     "n": 99,
+     "d": ""
+    },
+    {
+     "t": "9 个微服务，半年后我亲手合回了 2 个",
+     "u": "https://juejin.cn/post/7716496227826843682",
+     "n": 99,
+     "d": ""
+    },
+    {
+     "t": "Electron 里最贵的假设：渲染层是可信的",
+     "u": "https://juejin.cn/post/7716490579140476978",
+     "n": 99,
+     "d": ""
+    },
+    {
+     "t": "🚀🚀AI 自学习咋搞的？",
+     "u": "https://juejin.cn/post/7716855622968705039",
+     "n": 90,
+     "d": ""
+    },
+    {
+     "t": "＜script＞ 到底什么时候执行？",
+     "u": "https://juejin.cn/post/7716614268867772470",
+     "n": 90,
+     "d": ""
+    },
+    {
+     "t": "我微调了一个去AI味模型，拿去朱雀测了一下",
+     "u": "https://juejin.cn/post/7716597767703380009",
+     "n": 90,
+     "d": ""
+    },
+    {
+     "t": "Harness 标准化后，工程师还需要做哪些工程设计和决策",
+     "u": "https://juejin.cn/post/7716442167947149312",
+     "n": 90,
+     "d": ""
+    },
+    {
+     "t": "用户只发了 34 个字，Codex 却给 Qwen 发了 740 KB：我抓了一轮完整的 LLM 请求报文",
+     "u": "https://juejin.cn/post/7716179197349560374",
+     "n": 90,
+     "d": ""
+    },
+    {
+     "t": "TypeScript中的any/unknown/never三种类型应该怎么选？",
+     "u": "https://juejin.cn/post/7716009341853974538",
+     "n": 90,
+     "d": ""
+    },
+    {
+     "t": "别再手写大屏了：AI 一把梭，6 个坑先替你踩",
+     "u": "https://juejin.cn/post/7716855622968983567",
+     "n": 81,
+     "d": ""
+    },
+    {
+     "t": "30个字段的联动表单，AI写了2000行Bug，我删到300行才跑通",
+     "u": "https://juejin.cn/post/7716829206076489747",
+     "n": 81,
+     "d": ""
+    },
+    {
+     "t": "从零做一个 Vue 组件库（带文档站）",
+     "u": "https://juejin.cn/post/7716699532089032730",
+     "n": 81,
+     "d": ""
+    },
+    {
+     "t": "AI 写旅行文案总在胡说八道？我给小模型立了 7 条规矩，还封了 3 个后门",
+     "u": "https://juejin.cn/post/7716699532087803930",
+     "n": 81,
+     "d": ""
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "baijing",
+   "name": "白鲸出海",
+   "sub": "最新",
+   "region": "cn",
+   "home": "https://www.baijingapp.com/",
+   "unit": "",
+   "items": [
+    {
+     "t": "选品先问ChatGPT与Gemini，AI导购争夺搜索入口，亚马逊800亿美元电商广告创收生变？",
+     "u": "http://www.baijing.cn/article/57647",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 09:46:40 +0800"
+    },
+    {
+     "t": "AI购物叙事重燃，Meta Muse杀入欧盟，Shopify迎“重估时刻”",
+     "u": "http://www.baijing.cn/article/57648",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 10:13:47 +0800"
+    },
+    {
+     "t": "TikTok在泰国狂飙，超过Shopee",
+     "u": "http://www.baijing.cn/article/57649",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 11:01:55 +0800"
+    },
+    {
+     "t": "一天成交近70万，3D爆米花笔“画”出一条发财路",
+     "u": "http://www.baijing.cn/article/57650",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 11:31:50 +0800"
+    },
+    {
+     "t": "多站提现爆发异常？Shopee给虚拟收款设下门槛",
+     "u": "http://www.baijing.cn/article/57651",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 12:11:22 +0800"
+    }
+   ],
+   "stale": true
+  },
+  {
+   "id": "gtrends",
+   "name": "Google Trends",
+   "sub": "Daily · US",
+   "region": "os",
+   "home": "https://trends.google.com/trending?geo=US",
+   "unit": "+ 搜索",
+   "items": [
+    {
+     "t": "diogo jota",
+     "u": "https://trends.google.com/trends/explore?geo=US&q=diogo%20jota",
+     "n": 500,
+     "d": "500+ · Widow of Liverpool FC's Diogo Jota pays tribute at Anfield a"
+    },
+    {
+     "t": "playstation plus december lineup",
+     "u": "https://trends.google.com/trends/explore?geo=US&q=playstation%20plus%20december%20lineup",
+     "n": 500,
+     "d": "500+ · PlayStation Plus Game Catalog for December: Astro Bot, Mass "
+    },
+    {
+     "t": "paramount+",
+     "u": "https://trends.google.com/trends/explore?geo=US&q=paramount%2B",
+     "n": 500,
+     "d": "500+ · 'Coyote vs. Acme' Sets Streaming Date With Paramount+: Here'"
+    },
+    {
+     "t": "real madrid",
+     "u": "https://trends.google.com/trends/explore?geo=US&q=real%20madrid",
+     "n": 50000,
+     "d": "50000+ · ¡EN VIVO! Arsenal y Real Madrid juegan un partidazo de alto "
+    },
+    {
+     "t": "cesar chavez",
+     "u": "https://trends.google.com/trends/explore?geo=US&q=cesar%20chavez",
+     "n": 2000,
+     "d": "2000+ · Cesar Chavez Is Newly Accused of Sexual Misconduct Involving"
+    },
+    {
+     "t": "yan diomandé",
+     "u": "https://trends.google.com/trends/explore?geo=US&q=yan%20diomand%C3%A9",
+     "n": 1000,
+     "d": "1000+ · Une gestion nouvelle pour Mbappé, au bord de la surutilisati"
+    },
+    {
+     "t": "real",
+     "u": "https://trends.google.com/trends/explore?geo=US&q=real",
+     "n": 1000,
+     "d": "1000+ · Arsenal vs. Real Madrid LIVE: Champions League score, update"
+    },
+    {
+     "t": "vix",
+     "u": "https://trends.google.com/trends/explore?geo=US&q=vix",
+     "n": 1000,
+     "d": "1000+ · The 'VIX' just did something it hasn't done in 40 years"
+    },
+    {
+     "t": "lens vs bodø/glimt",
+     "u": "https://trends.google.com/trends/explore?geo=US&q=lens%20vs%20bod%C3%B8/glimt",
+     "n": 200,
+     "d": "200+ · Lens vs Bodø / Glimt: UEFA Champions League stats & head-to-"
+    },
+    {
+     "t": "southampton vs burnley",
+     "u": "https://trends.google.com/trends/explore?geo=US&q=southampton%20vs%20burnley",
+     "n": 200,
+     "d": "200+ · Southampton v Burnley: Championship stats & head-to-head"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "reddit",
+   "name": "Reddit",
+   "sub": "r/popular",
+   "region": "os",
+   "home": "https://www.reddit.com/r/popular/",
+   "unit": "",
+   "items": [
+    {
+     "t": "Robert Pattinson to Play James Bond in Denis Villeneuve's 007 Movie",
+     "u": "https://www.reddit.com/r/movies/comments/1xxrjzr/robert_pattinson_to_play_james_bond_in_denis/",
+     "n": 0,
+     "d": "r/movies"
+    },
+    {
+     "t": "When grandma is a retired occupational therapist",
+     "u": "https://www.reddit.com/r/MadeMeSmile/comments/1xyetul/when_grandma_is_a_retired_occupational_therapist/",
+     "n": 0,
+     "d": "r/MadeMeSmile"
+    },
+    {
+     "t": "Every time she said “my car broke down” my brain glitched",
+     "u": "https://www.reddit.com/r/SipsTea/comments/1xxrujo/every_time_she_said_my_car_broke_down_my_brain/",
+     "n": 0,
+     "d": "r/SipsTea"
+    },
+    {
+     "t": "Which bird is that and what is he doing?",
+     "u": "https://www.reddit.com/r/interestingasfuck/comments/1xygzrr/which_bird_is_that_and_what_is_he_doing/",
+     "n": 0,
+     "d": "r/interestingasfuck"
+    },
+    {
+     "t": "Ultimate UNO reverse card",
+     "u": "https://www.reddit.com/r/interesting/comments/1xyc9uq/ultimate_uno_reverse_card/",
+     "n": 0,
+     "d": "r/interesting"
+    },
+    {
+     "t": "Please judge me F 28. Guys don't approach me. I need to know where I'm at from 0-10",
+     "u": "https://www.reddit.com/r/amiuglytruth/comments/1xy5yyy/please_judge_me_f_28_guys_dont_approach_me_i_need/",
+     "n": 0,
+     "d": "r/amiuglytruth"
+    },
+    {
+     "t": "What is the flat thing and why is it there?",
+     "u": "https://www.reddit.com/r/whatisit/comments/1xxs5tv/what_is_the_flat_thing_and_why_is_it_there/",
+     "n": 0,
+     "d": "r/whatisit"
+    },
+    {
+     "t": "Bro working day and night to make people forget he was in Twilight",
+     "u": "https://www.reddit.com/r/SipsTea/comments/1xyejts/bro_working_day_and_night_to_make_people_forget/",
+     "n": 0,
+     "d": "r/SipsTea"
+    },
+    {
+     "t": "Crimean Bridge partially collapses after overnight attack, roadway span and arch fall into water",
+     "u": "https://www.reddit.com/r/worldnews/comments/1xydhnn/crimean_bridge_partially_collapses_after/",
+     "n": 0,
+     "d": "r/worldnews"
+    },
+    {
+     "t": "TIL in 2014, a California nursing home was shut down and abandoned by trained staff. Sixteen residents, some with dementia, were left behind. Seeing the need, the nursing home’s cook and janitor worked several days cooking, bathing and dispensing medications to residents until authorities arrived.",
+     "u": "https://www.reddit.com/r/todayilearned/comments/1xydko2/til_in_2014_a_california_nursing_home_was_shut/",
+     "n": 0,
+     "d": "r/todayilearned"
+    },
+    {
+     "t": "Robert Pattinson has been cast as the next James Bond.",
+     "u": "https://www.reddit.com/r/JamesBond/comments/1xxrjtb/robert_pattinson_has_been_cast_as_the_next_james/",
+     "n": 0,
+     "d": "r/JamesBond"
+    },
+    {
+     "t": "Customers at some of the nation’s largest banks are reporting difficulty accessing accounts online",
+     "u": "https://www.reddit.com/r/news/comments/1xxxpjn/customers_at_some_of_the_nations_largest_banks/",
+     "n": 0,
+     "d": "r/news"
+    },
+    {
+     "t": "New Ron Weasley doesn't give off dirt poor vibes the way old Ron Weasley did.",
+     "u": "https://www.reddit.com/r/okbuddycinephile/comments/1xyde2g/new_ron_weasley_doesnt_give_off_dirt_poor_vibes/",
+     "n": 0,
+     "d": "r/okbuddycinephile"
+    },
+    {
+     "t": "just one bite please",
+     "u": "https://www.reddit.com/r/OneOrangeBraincell/comments/1xybpvy/just_one_bite_please/",
+     "n": 0,
+     "d": "r/OneOrangeBraincell"
+    },
+    {
+     "t": "Kitten i rescued is now obsessed with me",
+     "u": "https://www.reddit.com/r/cats/comments/1xyaaxv/kitten_i_rescued_is_now_obsessed_with_me/",
+     "n": 0,
+     "d": "r/cats"
+    },
+    {
+     "t": "Structural Integrity.",
+     "u": "https://www.reddit.com/r/BeAmazed/comments/1xydti3/structural_integrity/",
+     "n": 0,
+     "d": "r/BeAmazed"
+    },
+    {
+     "t": "U.S. proposes blocking employers from sponsoring foreign workers for the same or similar jobs within 2 years of laying off American workers.",
+     "u": "https://www.reddit.com/r/technology/comments/1xy9znd/us_proposes_blocking_employers_from_sponsoring/",
+     "n": 0,
+     "d": "r/technology"
+    },
+    {
+     "t": "Pentagon fails ninth straight audit",
+     "u": "https://www.reddit.com/r/news/comments/1xy9enm/pentagon_fails_ninth_straight_audit/",
+     "n": 0,
+     "d": "r/news"
+    },
+    {
+     "t": "Norilsk, Russia - the most depressing place on earth",
+     "u": "https://www.reddit.com/r/interesting/comments/1xxxl0t/norilsk_russia_the_most_depressing_place_on_earth/",
+     "n": 0,
+     "d": "r/interesting"
+    },
+    {
+     "t": "Luke Littler is 4-3 down in a race to 5, with his opponent sat on 20 for the match. Needing 150 to keep his unbeaten Grand Slam record alive, he decides to take out three bullseyes in a row.",
+     "u": "https://www.reddit.com/r/nextfuckinglevel/comments/1xydqly/luke_littler_is_43_down_in_a_race_to_5_with_his/",
+     "n": 0,
+     "d": "r/nextfuckinglevel"
+    },
+    {
+     "t": "United Airlines just reported ANOTHER systemwide outage. First NVIDIA, then Microsoft, then the FAA ground stop, then banking apps and now United. What's your leading theory on all of this?",
+     "u": "https://www.reddit.com/r/AskReddit/comments/1xy3x8s/united_airlines_just_reported_another_systemwide/",
+     "n": 0,
+     "d": "r/AskReddit"
+    },
+    {
+     "t": "\"They Never Even Unpacked the Racks\": Police Raid on Nvidia Partner Megaspeed Finds Empty Server Frames and Missing H100 GPUs Amid Allegations Chips Were Flown to China During Retail Shortages",
+     "u": "https://www.reddit.com/r/pcmasterrace/comments/1xybg6e/they_never_even_unpacked_the_racks_police_raid_on/",
+     "n": 0,
+     "d": "r/pcmasterrace"
+    },
+    {
+     "t": "Robert Pattinson Is The New James Bond",
+     "u": "https://www.reddit.com/r/popculturechat/comments/1xxrmg0/robert_pattinson_is_the_new_james_bond/",
+     "n": 0,
+     "d": "r/popculturechat"
+    },
+    {
+     "t": "Reversed roles",
+     "u": "https://www.reddit.com/r/antimeme/comments/1xyh9ac/reversed_roles/",
+     "n": 0,
+     "d": "r/antimeme"
+    },
+    {
+     "t": "ich🤒iel",
+     "u": "https://www.reddit.com/r/ich_iel/comments/1xyfd6x/ichiel/",
+     "n": 0,
+     "d": "r/ich_iel"
+    }
+   ],
+   "stale": true
+  },
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "sub": "Front page",
+   "region": "os",
+   "home": "https://news.ycombinator.com/",
+   "unit": " pts",
+   "items": [
+    {
+     "t": "The internet needs new locks. Don't let NSA pick them",
+     "u": "https://soghoian.net/blog/internet-needs-new-locks/",
+     "n": 287,
+     "d": "75 comments"
+    },
+    {
+     "t": "Theta – A foundation model trained on neural network weights directly",
+     "u": "https://weightspacelabs.ai/theta/",
+     "n": 389,
+     "d": "142 comments"
+    },
+    {
+     "t": "HashiCorp has identified unauthorized access to HCP Terraform",
+     "u": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+     "n": 203,
+     "d": "52 comments"
+    },
+    {
+     "t": "Proofs for Free",
+     "u": "https://elm-lang.org/news/proofs-for-free",
+     "n": 84,
+     "d": "18 comments"
+    },
+    {
+     "t": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+     "u": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+     "n": 66,
+     "d": "4 comments"
+    },
+    {
+     "t": "France bill would jail Monero and crypto-mixer users for five years",
+     "u": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+     "n": 126,
+     "d": "94 comments"
+    },
+    {
+     "t": "SwiftCrossUI",
+     "u": "https://swiftcrossui.dev",
+     "n": 112,
+     "d": "32 comments"
+    },
+    {
+     "t": "Anneal – Formal verification for Rust programs in Lean 4",
+     "u": "https://github.com/google/anneal",
+     "n": 710,
+     "d": "205 comments"
+    },
+    {
+     "t": "Kodak Revives Microfilm for Long-Term Records Preservation",
+     "u": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+     "n": 446,
+     "d": "217 comments"
+    },
+    {
+     "t": "Ask HN: What are the best resources/examples for writing well?",
+     "u": "https://news.ycombinator.com/item?id=50820868",
+     "n": 166,
+     "d": "133 comments"
+    },
+    {
+     "t": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+     "u": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+     "n": 89,
+     "d": "30 comments"
+    },
+    {
+     "t": "Understanding the VP ≠ VNP Proof",
+     "u": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
+     "n": 89,
+     "d": "26 comments"
+    },
+    {
+     "t": "Nano Banana 3",
+     "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+     "n": 1276,
+     "d": "583 comments"
+    },
+    {
+     "t": "GPUI Has Its Own Repository",
+     "u": "https://zed.dev/blog/gpui-own-repository",
+     "n": 15,
+     "d": "3 comments"
+    },
+    {
+     "t": "Anthropic tries to block Claude from being used to crack security systems",
+     "u": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+     "n": 160,
+     "d": "151 comments"
+    },
+    {
+     "t": "The 10 Levels of Shader Math",
+     "u": "https://fragcoord.xyz/t/tf1bv2g5",
+     "n": 318,
+     "d": "69 comments"
+    },
+    {
+     "t": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+     "u": "https://arxiv.org/abs/2612.13694",
+     "n": 102,
+     "d": "96 comments"
+    },
+    {
+     "t": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+     "u": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+     "n": 1055,
+     "d": "664 comments"
+    },
+    {
+     "t": "Solving the K8s-1M Problem",
+     "u": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
+     "n": 54,
+     "d": "18 comments"
+    },
+    {
+     "t": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+     "u": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+     "n": 476,
+     "d": "190 comments"
+    },
+    {
+     "t": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
+     "u": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
+     "n": 85,
+     "d": "29 comments"
+    },
+    {
+     "t": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+     "u": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+     "n": 403,
+     "d": "277 comments"
+    },
+    {
+     "t": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+     "u": "https://twitter.com/i/trending/2130681329087906197",
+     "n": 31,
+     "d": "5 comments"
+    },
+    {
+     "t": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+     "u": "https://twitter.com/paulmillr/status/2129049156719427881",
+     "n": 243,
+     "d": "80 comments"
+    },
+    {
+     "t": "I am curious about the anti-AI motivations",
+     "u": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+     "n": 467,
+     "d": "1181 comments"
+    },
+    {
+     "t": "We Are All Playable Characters",
+     "u": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+     "n": 85,
+     "d": "72 comments"
+    },
+    {
+     "t": "State of AI, 2026",
+     "u": "https://openrouter.ai/state-of-ai/2026",
+     "n": 594,
+     "d": "193 comments"
+    },
+    {
+     "t": "Building a networking switch ASIC chip",
+     "u": "https://essenceia.github.io/projects/expresso/",
+     "n": 205,
+     "d": "25 comments"
+    },
+    {
+     "t": "What are OnlyFans creators really selling?",
+     "u": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+     "n": 121,
+     "d": "289 comments"
+    },
+    {
+     "t": "The Intel 8087 chip: logarithm algorithms",
+     "u": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+     "n": 157,
+     "d": "35 comments"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "ph",
+   "name": "Product Hunt",
+   "sub": "Today",
+   "region": "os",
+   "home": "https://www.producthunt.com/",
+   "unit": "",
+   "items": [
+    {
+     "t": "E-ROE Website Check-up",
+     "u": "https://www.producthunt.com/products/e-roe-website-check-up",
+     "n": 0,
+     "d": "<p> Seven HTML checks before you publish a webpage </p> <p> <a href=\"https://www.producthunt.com/products/e-roe-website-check-up?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Typist",
+     "u": "https://www.producthunt.com/products/typist-3",
+     "n": 0,
+     "d": "<p> Voice keyboard that types Hinglish the way you text </p> <p> <a href=\"https://www.producthunt.com/products/typist-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Rowel",
+     "u": "https://www.producthunt.com/products/rowel",
+     "n": 0,
+     "d": "<p> Local-first secrets manager. No account, no server. </p> <p> <a href=\"https://www.producthunt.com/products/rowel?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "ForeverLink",
+     "u": "https://www.producthunt.com/products/foreverlink",
+     "n": 0,
+     "d": "<p> The MCP for your World of Warcraft character </p> <p> <a href=\"https://www.producthunt.com/products/foreverlink?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Player Roots",
+     "u": "https://www.producthunt.com/products/player-roots",
+     "n": 0,
+     "d": "<p> Footballers' birthplaces and family roots on a 3D globe </p> <p> <a href=\"https://www.producthunt.com/products/player-roots?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "agent-bridge",
+     "u": "https://www.producthunt.com/products/agent-bridge-3",
+     "n": 0,
+     "d": "<p> Let your AI coding agent use all your computers </p> <p> <a href=\"https://www.producthunt.com/products/agent-bridge-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Solid",
+     "u": "https://www.producthunt.com/products/solid-3",
+     "n": 0,
+     "d": "<p> Autonomymaxxing your business. </p> <p> <a href=\"https://www.producthunt.com/products/solid-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Viktor Jobs",
+     "u": "https://www.producthunt.com/products/viktor",
+     "n": 0,
+     "d": "<p> Delegate outcomes, not tasks </p> <p> <a href=\"https://www.producthunt.com/products/viktor?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Career Visibility Report by Trove",
+     "u": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+     "n": 0,
+     "d": "<p> See what AI tells people about you for free </p> <p> <a href=\"https://www.producthunt.com/products/career-visibility-report-by-trove?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Amnify",
+     "u": "https://www.producthunt.com/products/amnify",
+     "n": 0,
+     "d": "<p> AI agents that find security issues and fix them via PRs </p> <p> <a href=\"https://www.producthunt.com/products/amnify?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Cora by Canva",
+     "u": "https://www.producthunt.com/products/canva",
+     "n": 0,
+     "d": "<p> Canva's AI agent that builds whole projects, fully editable </p> <p> <a href=\"https://www.producthunt.com/products/canva?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Haiva Companion",
+     "u": "https://www.producthunt.com/products/haiva",
+     "n": 0,
+     "d": "<p> Your private AI companion, even offline </p> <p> <a href=\"https://www.producthunt.com/products/haiva?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "powerlifter.tech",
+     "u": "https://www.producthunt.com/products/powerlifter-tech",
+     "n": 0,
+     "d": "<p>"
+    },
+    {
+     "t": "Motionmallow",
+     "u": "https://www.producthunt.com/products/motionmallow",
+     "n": 0,
+     "d": "<p> The video editor that does the editing for you </p> <p> <a href=\"https://www.producthunt.com/products/motionmallow?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Fencer Intel",
+     "u": "https://www.producthunt.com/products/fencer-intel",
+     "n": 0,
+     "d": "<p> Find exploited vulnerabilities in your dependencies, free </p> <p> <a href=\"https://www.producthunt.com/products/fencer-intel?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "ReleaseBase",
+     "u": "https://www.producthunt.com/products/releasebase-2",
+     "n": 0,
+     "d": "<p> Turn commits into polished release notes, then ship them </p> <p> <a href=\"https://www.producthunt.com/products/releasebase-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Sphere",
+     "u": "https://www.producthunt.com/products/sphere-7",
+     "n": 0,
+     "d": "<p> Fast calorie tracking, built on USDA data </p> <p> <a href=\"https://www.producthunt.com/products/sphere-7?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Switch AI",
+     "u": "https://www.producthunt.com/products/switch-11",
+     "n": 0,
+     "d": "<p> Your AI agents are now teammates in Slack or Teams </p> <p> <a href=\"https://www.producthunt.com/products/switch-11?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Mistral Crashtral",
+     "u": "https://www.producthunt.com/products/mistral-7b",
+     "n": 0,
+     "d": "<p> Mistral's physics model for frontal crash simulation </p> <p> <a href=\"https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Nano Banana 3",
+     "u": "https://www.producthunt.com/products/nano-banana-3-6",
+     "n": 0,
+     "d": "<p> Google's image model with 8K output, transparency and layers </p> <p> <a href=\"https://www.producthunt.com/products/nano-banana-3-6?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Blutui",
+     "u": "https://www.producthunt.com/products/blutui",
+     "n": 0,
+     "d": "<p> Agentic web development built for agencies </p> <p> <a href=\"https://www.producthunt.com/products/blutui?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Context Link",
+     "u": "https://www.producthunt.com/products/context-link",
+     "n": 0,
+     "d": "<p> Keep company context across multiple tools in sync </p> <p> <a href=\"https://www.producthunt.com/products/context-link?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "Mina 2.0",
+     "u": "https://www.producthunt.com/products/mina-meeting-assistant",
+     "n": 0,
+     "d": "<p> AI sales teammate that works the whole call with your reps </p> <p> <a href=\"https://www.producthunt.com/products/mina-meeting-assistant?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "kitvas",
+     "u": "https://www.producthunt.com/products/kitvas",
+     "n": 0,
+     "d": "<p> Prototype screens from your own design system in Claude Code </p> <p> <a href=\"https://www.producthunt.com/products/kitvas?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    },
+    {
+     "t": "CloudSwap",
+     "u": "https://www.producthunt.com/products/cloudswap",
+     "n": 0,
+     "d": "<p> Run every agent job on the cheapest cloud that fits </p> <p> <a href=\"https://www.producthunt.com/products/cloudswap?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "gh",
+   "name": "GitHub Trending",
+   "sub": "Trending",
+   "region": "os",
+   "home": "https://github.com/trending",
+   "unit": " ★",
+   "items": [
+    {
+     "t": "magnitudedev/magnitude",
+     "u": "https://github.com/magnitudedev/magnitude",
+     "n": 1585,
+     "d": "Open source inference engine that spreads models across your GPU, RAM,"
+    },
+    {
+     "t": "BitterSecurity/Decepticon",
+     "u": "https://github.com/BitterSecurity/Decepticon",
+     "n": 602,
+     "d": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+     "t": "sponsors/unslothai",
+     "u": "https://github.com/sponsors/unslothai",
+     "n": 344,
+     "d": "Local UI to run and train LLMs and diffusion models. Supports GGUF, ML"
+    },
+    {
+     "t": "hindsightai/hindsight",
+     "u": "https://github.com/hindsightai/hindsight",
+     "n": 1563,
+     "d": "Hindsight: Agent Memory That Learns"
+    },
+    {
+     "t": "ruvnet/ruflo",
+     "u": "https://github.com/ruvnet/ruflo",
+     "n": 470,
+     "d": "🌊 The original agent harness. Deploy intelligent multi-player swarms, "
+    },
+    {
+     "t": "sponsors/mksglu",
+     "u": "https://github.com/sponsors/mksglu",
+     "n": 175,
+     "d": "Free, local plugin that keeps tool output out of your coding agent's c"
+    },
+    {
+     "t": "sponsors/PurpleDoubleD",
+     "u": "https://github.com/sponsors/PurpleDoubleD",
+     "n": 463,
+     "d": "The all-in-one local AI studio for your desktop: chat, image and video"
+    },
+    {
+     "t": "langbot-app/LangBot",
+     "u": "https://github.com/langbot-app/LangBot",
+     "n": 387,
+     "d": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发"
+    },
+    {
+     "t": "sponsors/ethanplusai",
+     "u": "https://github.com/sponsors/ethanplusai",
+     "n": 241,
+     "d": "Sellbird (formerly Harvey): the open-source outreach platform that run"
+    },
+    {
+     "t": "rancher/rancher",
+     "u": "https://github.com/rancher/rancher",
+     "n": 168,
+     "d": "Complete container management platform"
+    },
+    {
+     "t": "XiaomingX/ai-money-maker-handbook",
+     "u": "https://github.com/XiaomingX/ai-money-maker-handbook",
+     "n": 217,
+     "d": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money "
+    },
+    {
+     "t": "elastic/elasticsearch",
+     "u": "https://github.com/elastic/elasticsearch",
+     "n": 196,
+     "d": "Free and Open Source, Distributed, RESTful Search Engine"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "wiki",
+   "name": "Wikipedia",
+   "sub": "Most read",
+   "region": "os",
+   "home": "https://en.wikipedia.org/wiki/Wikipedia:Top_25_Report",
+   "unit": " 次",
+   "items": [
+    {
+     "t": "Primitive accumulation",
+     "u": "https://en.wikipedia.org/wiki/Primitive_accumulation",
+     "n": 329428,
+     "d": ""
+    },
+    {
+     "t": "Frank Miller",
+     "u": "https://en.wikipedia.org/wiki/Frank_Miller",
+     "n": 233380,
+     "d": ""
+    },
+    {
+     "t": "Killing of Jacky Jie Cai Liang",
+     "u": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+     "n": 185803,
+     "d": ""
+    },
+    {
+     "t": "Alexandria Ocasio-Cortez",
+     "u": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
+     "n": 182299,
+     "d": ""
+    },
+    {
+     "t": ".xxx",
+     "u": "https://en.wikipedia.org/wiki/.xxx",
+     "n": 174320,
+     "d": ""
+    },
+    {
+     "t": "Deaths in 2026",
+     "u": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+     "n": 146353,
+     "d": ""
+    },
+    {
+     "t": "Ramayana (2026 film)",
+     "u": "https://en.wikipedia.org/wiki/Ramayana_%282026_film%29",
+     "n": 125585,
+     "d": ""
+    },
+    {
+     "t": "Eetha",
+     "u": "https://en.wikipedia.org/wiki/Eetha",
+     "n": 119595,
+     "d": ""
+    },
+    {
+     "t": "Maatrubhumi: May War Rest in Peace",
+     "u": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
+     "n": 117620,
+     "d": ""
+    },
+    {
+     "t": "Avengers: Doomsday",
+     "u": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "n": 105352,
+     "d": ""
+    },
+    {
+     "t": "Jeff Bezos",
+     "u": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+     "n": 86166,
+     "d": ""
+    },
+    {
+     "t": "List of highest-grossing Indian films",
+     "u": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
+     "n": 84757,
+     "d": ""
+    },
+    {
+     "t": "Presley Gerber",
+     "u": "https://en.wikipedia.org/wiki/Presley_Gerber",
+     "n": 83732,
+     "d": ""
+    },
+    {
+     "t": "Ulrich Siegmund",
+     "u": "https://en.wikipedia.org/wiki/Ulrich_Siegmund",
+     "n": 74056,
+     "d": ""
+    },
+    {
+     "t": ".xyz",
+     "u": "https://en.wikipedia.org/wiki/.xyz",
+     "n": 70221,
+     "d": ""
+    },
+    {
+     "t": "Michael Caine",
+     "u": "https://en.wikipedia.org/wiki/Michael_Caine",
+     "n": 69508,
+     "d": ""
+    },
+    {
+     "t": "Ansel Adams",
+     "u": "https://en.wikipedia.org/wiki/Ansel_Adams",
+     "n": 68964,
+     "d": ""
+    },
+    {
+     "t": "Jun Maeda",
+     "u": "https://en.wikipedia.org/wiki/Jun_Maeda",
+     "n": 67962,
+     "d": ""
+    },
+    {
+     "t": "Ruby Franke",
+     "u": "https://en.wikipedia.org/wiki/Ruby_Franke",
+     "n": 67611,
+     "d": ""
+    },
+    {
+     "t": "Elizabeth Holmes",
+     "u": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
+     "n": 60839,
+     "d": ""
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "bsky",
+   "name": "Bluesky",
+   "sub": "What's Hot",
+   "region": "os",
+   "home": "https://bsky.app/",
+   "unit": " ♥",
+   "items": [
+    {
+     "t": "过去一年多里我在蓝天很安静，主要原因不是因为没有东西想和大家分享，其实我每天都花大把时间在社交媒体上，蓝天也是天天来看。但是突然不想在线上多说话，是因为我开始在线下说从前在线上说过的那些话。 去年9月…",
+     "u": "https://bsky.app/profile/mifugen2025.bsky.social/post/3n47pj73hhk2z",
+     "n": 45,
+     "d": "@mifugen2025.bsky.social"
+    },
+    {
+     "t": "我要跳了",
+     "u": "https://bsky.app/profile/ouomilk.bsky.social/post/3n4abr3ayac2s",
+     "n": 9,
+     "d": "@ouomilk.bsky.social"
+    },
+    {
+     "t": "波麗波麗波麗",
+     "u": "https://bsky.app/profile/fujimoto4484.bsky.social/post/3n4akwathlk2b",
+     "n": 9,
+     "d": "@fujimoto4484.bsky.social"
+    },
+    {
+     "t": "That’s *one* way to lounge 😹😹",
+     "u": "https://bsky.app/profile/katskitties.bsky.social/post/3n4ayhkhixc2i",
+     "n": 308,
+     "d": "@katskitties.bsky.social"
+    },
+    {
+     "t": "在自己的信息茧房里我以为人人都在关注Shaoling Huang的遭遇，刚刚打开捐款链接却发现离40w的目标仍有21%的距离，在另一边捐款数额已达千万级，各界名人都被监督着紧盯着催促着捐款以表真心的时…",
+     "u": "https://bsky.app/profile/keepzzmg.bsky.social/post/3n4airu5zds2m",
+     "n": 25,
+     "d": "@keepzzmg.bsky.social"
+    },
+    {
+     "t": "从视频看：12岁男孩抢了梁杰财的帽子就跑，梁追上去推了一把男孩，男孩打了一拳，梁踢了一脚，15岁女孩和17岁男孩都冲过去干预，梁左手推开男孩、右手一拳将女孩打跌坐在座位上，转身跑出车厢，两名男孩追出去…",
+     "u": "https://bsky.app/profile/fangshimin.bsky.social/post/3n47opkkoo22v",
+     "n": 54,
+     "d": "@fangshimin.bsky.social"
+    },
+    {
+     "t": "伟大祖国人民如此散德性，感觉自己被欺负了，知道反歧视了，平时一口一个尼格叫的很顺口嘛，我是很难和那些玩意儿团结在一起的。一个个的拿人命在那表演，还拉清单，看看谁没表态，最新豆瓣都拉到李沧东了，既然这么…",
+     "u": "https://bsky.app/profile/ive456.bsky.social/post/3n4a5u2pnkc2c",
+     "n": 10,
+     "d": "@ive456.bsky.social"
+    },
+    {
+     "t": "既然有人感慨关于梁杰才和黄仁勋的讨论不多，那我来写一篇😂 首先，蓝天上对梁或者黄的讨论不激烈是因为大家的共识比较高，不会因为“梁的被害说明黑人就是暴力” “虽然黄通共，还是川普家族的钱袋子，但他还是华…",
+     "u": "https://bsky.app/profile/nariko-gyokusou.bsky.social/post/3n46jyg6jvk2y",
+     "n": 51,
+     "d": "@nariko-gyokusou.bsky.social"
+    },
+    {
+     "t": "結果老婆帶我去買了皮鞋當生日禮物 雖然是上班的必需品，少了一點興奮與期待，但拿到漂亮的鞋子還是很開心 台灣牌ORINGO林果良品手工皮鞋 實際顏色偏酒紅，可惜我顏色還原的不好",
+     "u": "https://bsky.app/profile/sacofat.bsky.social/post/3n4aelo5d7s2c",
+     "n": 37,
+     "d": "@sacofat.bsky.social"
+    },
+    {
+     "t": "We are a safe haven for wildlife around us, including foxes 🦊",
+     "u": "https://bsky.app/profile/bireeves95.bsky.social/post/3n4avt5vhys2z",
+     "n": 1427,
+     "d": "@bireeves95.bsky.social"
+    },
+    {
+     "t": "疲",
+     "u": "https://bsky.app/profile/yacosuke.bsky.social/post/3n4724b6juk2f",
+     "n": 25,
+     "d": "@yacosuke.bsky.social"
+    },
+    {
+     "t": "在梁杰才致死案中，我谴责的是暴力致死频发和行凶者的低龄化问题，以及各国面对这些游离于法律之外的天生坏种的无奈，这个课题需要足够的智慧去解决 搞大规模的种族对立以及因此而产生的种族歧视只会加深社会的分裂…",
+     "u": "https://bsky.app/profile/shengruxiahua.bsky.social/post/3n46o47ns6s2h",
+     "n": 46,
+     "d": "@shengruxiahua.bsky.social"
+    },
+    {
+     "t": "我其实挺悲观的，国家要有凝聚力必须有价值观，但所有强势的价值观都把人当成耗材，不管是金钱、民族主义、宗教、意识形态、社会运动。 也许国家这种形式到了必须解体的地步，“国家必须死，因为百姓必须生。”",
+     "u": "https://bsky.app/profile/gywang.one/post/3n477mi4zxc2g",
+     "n": 24,
+     "d": "@gywang.one"
+    },
+    {
+     "t": "Never forget what they took from us",
+     "u": "https://bsky.app/profile/prof-hinkley.bsky.social/post/3n4aqived7s2j",
+     "n": 752,
+     "d": "@prof-hinkley.bsky.social"
+    },
+    {
+     "t": "#RadioStatic #StaticRadio #voxal 最近很喜欢蓝色和紫色背景…",
+     "u": "https://bsky.app/profile/jessiejjjj.bsky.social/post/3n47mh26zwk2v",
+     "n": 157,
+     "d": "@jessiejjjj.bsky.social"
+    },
+    {
+     "t": "Female Finch Finding it hard to believe what I'm seeing...",
+     "u": "https://bsky.app/profile/dreamcatcher01.bsky.social/post/3n4ap3j77is2x",
+     "n": 251,
+     "d": "@dreamcatcher01.bsky.social"
+    },
+    {
+     "t": "was it money",
+     "u": "https://bsky.app/profile/milesklee.bsky.social/post/3n4awtnnypc2c",
+     "n": 1009,
+     "d": "@milesklee.bsky.social"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "lobsters",
+   "name": "Lobsters",
+   "sub": "Hot",
+   "region": "os",
+   "home": "https://lobste.rs/",
+   "unit": "",
+   "items": [
+    {
+     "t": "Proofs for free",
+     "u": "https://elm-lang.org/news/proofs-for-free",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 08:33:41 -0600"
+    },
+    {
+     "t": "What is your personal infosec setup?",
+     "u": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 04:38:00 -0600"
+    },
+    {
+     "t": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
+     "u": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 05:44:20 -0600"
+    },
+    {
+     "t": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+     "u": "https://neovim.io/news/release-0.13/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 12:36:16 -0600"
+    },
+    {
+     "t": "Making rustc faster with TPDE",
+     "u": "https://technop.org/blog/tpde/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 17:03:28 -0600"
+    },
+    {
+     "t": "Zig, C, Rust and Go: Which One for Which Job",
+     "u": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 12:09:06 -0600"
+    },
+    {
+     "t": "Systems & Specs",
+     "u": "https://people.csail.mit.edu/rachit/post/specs/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 14:03:53 -0600"
+    },
+    {
+     "t": "NemesIIS: The Path to RCE in Microsoft IIS",
+     "u": "https://www.slcyber.io/research/nemesiis-writeup",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 02:15:30 -0600"
+    },
+    {
+     "t": "Solving the k8s-1m Problem",
+     "u": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 11:19:05 -0600"
+    },
+    {
+     "t": "Deriving Transducers",
+     "u": "https://jnkr.tech/blog/deriving-transducers",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 09:39:34 -0600"
+    },
+    {
+     "t": "Who compiled the compiler? Verifying the OCaml bootstrap",
+     "u": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 14:27:03 -0600"
+    },
+    {
+     "t": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+     "u": "https://arxiv.org/abs/2612.13694",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 12:17:21 -0600"
+    },
+    {
+     "t": "Managing Ubuntu desktops",
+     "u": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 10:40:28 -0600"
+    },
+    {
+     "t": "Formatting code blocks in HTML",
+     "u": "https://ratfactor.com/cards/html-code-blocks",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 09:53:10 -0600"
+    },
+    {
+     "t": "Hardware State Read-Out in Kernel Mode-Setting (KMS)",
+     "u": "https://www.mripard.dev/2026/12/09/drm-state-readout.html",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 08:28:04 -0600"
+    },
+    {
+     "t": "An open letter to web framework authors",
+     "u": "https://open-letter-web-devs.stardustdb.com/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 10:14:06 -0600"
+    },
+    {
+     "t": "Anneal : Formal verification for Rust programs in Lean 4",
+     "u": "https://anneal.rs/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 10:16:08 -0600"
+    },
+    {
+     "t": "Hologram v0.13: R.I.P. Loading Spinner",
+     "u": "https://hologram.page/blog/hologram-v0-13",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 12:32:59 -0600"
+    },
+    {
+     "t": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+     "u": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 21:39:36 -0600"
+    },
+    {
+     "t": "Inside the Intel 8087 chip: logarithm algorithms",
+     "u": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 12:49:35 -0600"
+    },
+    {
+     "t": "Gödel’s letter to von Neumann (1956)",
+     "u": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf",
+     "n": 0,
+     "d": "Mon, 07 Dec 2026 21:14:49 -0600"
+    },
+    {
+     "t": "The Tech Stack for My First Book",
+     "u": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+     "n": 0,
+     "d": "Mon, 07 Dec 2026 09:58:54 -0600"
+    },
+    {
+     "t": "A homebrew 16K Sord M5 cartridge board",
+     "u": "https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 21:30:39 -0600"
+    },
+    {
+     "t": "Finding a zero-day RCE in Zoom's custom video codec",
+     "u": "https://mrbruh.com/zoom/",
+     "n": 0,
+     "d": "Mon, 07 Dec 2026 19:29:41 -0600"
+    },
+    {
+     "t": "Incident Report: Ingestion Outage",
+     "u": "https://www.honeycomb.io/blog/incident-report-ingestion-outage",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 07:53:19 -0600"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "techcrunch",
+   "name": "TechCrunch",
+   "sub": "Latest",
+   "region": "os",
+   "home": "https://techcrunch.com/",
+   "unit": "",
+   "items": [
+    {
+     "t": "You might be able to get an iPhone Duo for the holidays after all",
+     "u": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 20:21:26 +0000"
+    },
+    {
+     "t": "AI’s Jevons paradox may be losing steam",
+     "u": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 20:04:30 +0000"
+    },
+    {
+     "t": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+     "u": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 19:11:23 +0000"
+    },
+    {
+     "t": "Claude’s new explore page will let you find artifacts created by your colleagues",
+     "u": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 19:00:00 +0000"
+    },
+    {
+     "t": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+     "u": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 17:50:19 +0000"
+    },
+    {
+     "t": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+     "u": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 17:47:47 +0000"
+    },
+    {
+     "t": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+     "u": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 17:00:00 +0000"
+    },
+    {
+     "t": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+     "u": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 16:44:28 +0000"
+    },
+    {
+     "t": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+     "u": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 16:33:45 +0000"
+    },
+    {
+     "t": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+     "u": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 16:30:00 +0000"
+    },
+    {
+     "t": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+     "u": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 15:25:26 +0000"
+    },
+    {
+     "t": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+     "u": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 14:30:00 +0000"
+    },
+    {
+     "t": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+     "u": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 14:00:00 +0000"
+    },
+    {
+     "t": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
+     "u": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 14:00:00 +0000"
+    },
+    {
+     "t": "Spotify lays off 400 people as part of broad restructuring exercise",
+     "u": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 12:15:01 +0000"
+    },
+    {
+     "t": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+     "u": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 12:00:00 +0000"
+    },
+    {
+     "t": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+     "u": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 10:00:00 +0000"
+    },
+    {
+     "t": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+     "u": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 23:54:44 +0000"
+    },
+    {
+     "t": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+     "u": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 23:06:51 +0000"
+    },
+    {
+     "t": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+     "u": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 22:54:27 +0000"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "verge",
+   "name": "The Verge",
+   "sub": "Latest",
+   "region": "os",
+   "home": "https://www.theverge.com/",
+   "unit": "",
+   "items": [
+    {
+     "t": "The Verge’s 2026 gift guide for dads",
+     "u": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+     "n": 0,
+     "d": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated this year's gift list with the modern father in mind, whether he's a gamer, creator, chef, or simply a gadget lover. There's a lot in here we think he'll like, from noise-canceling headphones like the Sonos Ace Ultra and an autonomous drone to a brilliant QD-OLED monitor and a nifty light that's perfect for illuminating his next campsi … Read the full story at The Verge."
+    },
+    {
+     "t": "Here are the shipping deadlines to send your holiday gifts on time",
+     "u": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
+     "n": 0,
+     "d": "Amazon Prime members may be eligible for free same-day delivery.﻿ | Photo: Justin Sullivan / Getty Images Let’s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you’re suddenly up against the clock, racing your gifts to your local post office, FedEx store, or UPS location. We’ve all been there, and we’d like to help as you plan your next move as you start sending your holiday packages. If you plan to send your gifts by traditional mail this year, we’ve compiled domestic shipping deadlines for various carriers and major retailers so you can plan ahead and ensure your packages arrive before the holidays. Hopefully, it will help you avoid some unwanted stress — well, assuming that’s even possible this time of year. Final day to shipShips via this serviceDecember 21stUPS 3 Day SelectDecember 22ndUPS 2nd Day AirDecember 23rdUPS Next Day Air With UPS, you have until Wednesday, December 23rd, to ship via Next Day Air and have your package arrive by Thursday, December 24th. Packages shipped via Next Day Air after the 23rd won’t arrive until after Christmas. Tuesday, December 22nd, is the last day to ship via 2nd Day Air if you want your package to arrive by December 24th. You can also opt for UPS’s 3 Day Select option until Monday, December 21st, to have it arrive by the 24th. If you plan to ship your packages before then, you should be fine with standard pickup and delivery. See more details regarding UPS shipping deadlines here. Final day to shipShips via this serviceDecember 21stFedEx Express SaverDecember 22ndFedEx 2Day and 2Day AMDecember 24thFedEx SameDay FedEx says the cutoff for SameDay delivery is Thursday, December 24th, but shipping that late is risky, as even a slight delay could mean your package arrives after Christmas. However, if you ship your package by Wednesday, December 23rd, you can opt for one of FedEx’s overnight shipping services. Tuesday, December 22nd, is the last day to choose either of its two-day shipping methods. If you get it to FedEx by Monday, December 21st, you can also choose Express Saver for a more reasonable shipping fee. See more details regarding FedEx shipping deadlines here. Final day to shipShips via this serviceDecember 17thFirst-Class MailDecember 17thUSPS Ground AdvantageDecember 18thPriority MailDecember 19thPriority Mail Express Saturday, December 19th, is the final day to send packages (to arrive by Christmas Eve) via USPS Priority Mail Express, while the cutoff date for packages to be delivered before Christmas via standard Priority Mail is Friday, December 18th. First-Class Mail packages and those you intend to send via USPS Ground Advantage, meanwhile, must be sent by Thursday, December 17th, if you want them to arrive in time for Christmas. See more details regarding USPS shipping deadlines here. Amazon holiday shipping deadlines If you subscribe to Amazon Prime and live in an eligible ZIP code in the US, you may be able to get Same-Day Delivery on certain items through December 24th. You’ll need to meet the “minimum threshold” of eligible items in your cart; however, the exact threshold varies by location (see here for more details). Same-Day Delivery costs up to $2.99 per order for Prime members whose orders fall under the threshold, or up to $12.99 for non-Prime customers. Prime members can get One-Day Delivery for eligible products through December 23rd with no minimum purchase amount or Two-Day Delivery through December 22nd. Shipping times and prices may vary by product type, size, and whether it ships directly from Amazon or a third-party seller, so check the expected arrival date at checkout and choose accordingly. Best Buy holiday shipping deadlines If you’re a My Best Buy Plus or Total subscriber, you can get free two-day shipping on eligible items with no minimum order requirement. Members of the free My Best Buy tier also qualify for free standard shipping with no minimum order requirement, while non-members must meet the $35 order threshold (before taxes but after coupons). Shipping options vary by item. Free next-day delivery is available on select items through December 23rd if you order by 10:30AM local time. You can get same-day delivery if you order your package on December 24th, as long as you place your order by 12PM local time. If you order online by 5PM local time on Christmas Eve, you’ll also be eligible for in-store or curbside pickup until 7PM. Keep in mind that Best Buy’s shipment and arrival dates vary by item. Major appliances, for instance, may take longer to be delivered than smaller, more conventional electronics. Walmart holiday shipping deadlines Walmart typically announces its holiday shipping deadlines in early December but hasn’t done so this year. In the meantime, here’s what we know about the retailer’s current shipping and delivery options. Walmart offers free standard shipping on orders of $35 sold directly from Walmart. Next-day shipping is also available in some areas. Walmart offers free next-day and two-day shipping to Walmart Plus subscribers with no order minimum. However, your package’s arrival date may vary depending on whether Walmart or a third-party seller ships your item. The retailer offers same-day pickup and delivery on eligible items, subject to availability. Walmart Plus subscribers can also get free scheduled same-day delivery on orders of $35 or more. Last-minute shoppers can also take advantage of Walmart’s Express Delivery service for an additional $10 fee, though non-members must also pay the standard delivery fee. Target holiday shipping deadlines Target has announced its holiday store hours but has yet to confirm this year’s shipping, pickup, and same-day delivery deadlines, which it typically shares in December. In the meantime, here’s what we know so far. Target stores will be open until midnight through December 23rd. All stores will close by 8PM local time on Christmas Eve and remain closed on Christmas Day. Target offers free in-store and curbside pickup on eligible items. However, the retailer has yet to specify its Christmas Eve order cutoff times for 2026. Orders placed by 6PM local time on Christmas Eve are eligible for in-store pickup until 8PM. Those with a Target Circle card can receive free two-day shipping on many items from the retailer’s website. Next-day shipping is also available in select markets, though order cutoff times vary by location. Many (but not all) orders over $35 are eligible for free shipping, even if you don’t have a Target Circle card or Circle 360 membership. Eligibility depends on the item’s location and your ZIP code. As with Walmart and Amazon, be aware that items shipped or sold by third-party retailers at Target may result in longer lead times. Product listings usually spell out your options for pickup, same-day delivery, and standard shipping — complete with estimated availability times — before you add them to your cart."
+    },
+    {
+     "t": "YouTube now shows different thumbnails to different people",
+     "u": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+     "n": 0,
+     "d": "The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now. Creators can upload up to three thumbnails for one video and \"YouTube will show the version that resonates best with different audiences,\" according to YouTube CEO Neal Mohan. \"Someone discovering your channel for the first time might be drawn to a very different thumbnail than a longtime subscriber,\" Mohan says. The dynamic thumbnails are one of several updates over the past couple years to give creators multiple ways to present the same video, though the changes increasingly mean t … Read the full story at The Verge."
+    },
+    {
+     "t": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
+     "u": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
+     "n": 0,
+     "d": "Anker’s 140W charger can power two laptops simultaneously. | Image: Anker If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. And right now, you can pick it up at Amazon and directly from Anker (with code WS24GCIUE2) in one of two colors for $59.99 ($30 off) , which matches the block’s best price to date. Anker Charger (140W, 4-Port, PD 3.1) with USB-C Cable Where to Buy: $89.99 $59.99 at Amazon $89.99 $59.99 at Anker (with code WS24GCIUE2) With three USB-C ports and a single USB-A port, Anker’s wall charger lets you top off your laptop, smartphone, Nintendo Switch, and a pair of wireless earbuds without having to hunt for multiple outlets at the airport. Two of the three USB-C ports can deliver up to 140W, which is enough to charge a compatible 16-inch MacBook Pro to 50 percent in about 30 minutes. You can also share the charger with a travel companion, as it can power two laptops at up to 70W individually or distribute up to 134W across all four ports. Anker even includes a five-foot USB-C cable, so you don’t have to remember to bring one. Beyond its fast-charging capabilities, Anker’s GaN charger includes a few thoughtful design touches, including foldable prongs and ports positioned on the bottom for a more secure fit. Its most notable feature, though, is its built-in color display, which shows how much power each connected device is drawing in real time, so you can quickly check whether your laptop or phone is charging at full speed while topping off devices before a flight. The screen also displays the charger’s total power output and temperature status, and you can rotate the on-screen information for easier viewing."
+    },
+    {
+     "t": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
+     "u": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
+     "n": 0,
+     "d": "The Arctis Nova 3 is a basic but impressive gaming headset. | Image: The Verge If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an impressively comfortable wireless headset for the price, one that’s compatible with PC, the original Nintendo Switch and Switch 2, PlayStation consoles, and mobile devices. SteelSeries Arctis Nova 3 Wireless Where to Buy: $109.99 $69.99 at Best Buy The Arctis Nova 3 offers a lot of value for casual gamers, including support for a low-latency 2.4GHz connection via a USB-C dongle, up to 40 hours of battery life on a single charge, and quick-switch Bluetooth if you want to take the detachable boom mic off and use it as a pair of regular headphones. The SteelSeries app also features hundreds of game-specific profiles that tweak the equalizer, letting you highlight footsteps in competitive shooters or bring out dialogue in story-based games. Other deals to consider If you’re taking your Switch 2 on an upcoming trip, you can save $10 on Belkin’s Charging Grip at Amazon, which brings the starting price down to an all-time low of $89.99. The ergonomic grip adds some extra heft to your Joy-Cons for a more comfortable experience, while protecting your console from minor bumps and bruises. The 10,000mAh power bank also attaches magnetically to the back, provides enough juice for up to 1.5 full charges, and includes an integrated cable for easy setup. The MacBook Neo is $50 off right now, which isn’t quite as low as the price we saw during Black Friday, but it’s still a good deal given Apple raised hardware pricing in June. The 256GB model (Amazon, Best Buy) and the 512GB model with Touch ID (Amazon, Best Buy) are discounted to $649 and $749, respectively, although Best Buy’s site says the deal is ending tomorrow, December 10th. Read our review. If you’re old enough to remember Y2K, you may also benefit from a massage gun. Luckily, the ultra-portable, three-speed Theragun Mini 3 is currently available for $159.99 ($70 off) from Amazon, Best Buy, and Therabody in a variety of semi-translucent, turn-of-the-millennium-inspired colors, as well as more traditional options like black and tan."
+    },
+    {
+     "t": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+     "u": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+     "n": 0,
+     "d": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed in to add, \"And it won't even require a quantum computer it turns out…\", which some have read as an allusion to the recent announcement by OpenAI and Anthropic that they had found \"weaknesses\" in the cryptography underlying much of the internet. And it won't even require a quantum computer it t … Read the full story at The Verge."
+    },
+    {
+     "t": "Kodak brings back microfilm as a backup against digital data loss",
+     "u": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
+     "n": 0,
+     "d": "Kodak announced it's making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages, cyberattacks, and widespread concern about the security of cryptography algorithms used to secure data in the wake of quantum computing and AI advancements. It said in a press release that the new \"cyber-attack proof\" microfilm products are intended to complement digital storage, pointing out that microfilm \"can't be altered or deleted\" and \"requires no software updates, hardware migrations, or constant power consumption.\" According to Kodak, its return to … Read the full story at The Verge."
+    },
+    {
+     "t": "Polymarket says gambling on anything is a First Amendment right",
+     "u": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit",
+     "n": 0,
+     "d": "Polymarket is suing Utah over its attempt to ban prediction markets, arguing that it violates the right to free speech. In a lawsuit filed on Tuesday, Polymarket calls itself a \"publisher,\" claiming the \"speech\" it generates is protected by the First Amendment - and so are the trades directly tied to it, as reported earlier by Bloomberg Law. The lawsuit comes just months after a federal judge ruled that Utah can enforce state gambling laws against prediction markets like Polymarket and Kalshi. Utah is one of many states attempting to rein in prediction markets, as it has sued Kalshi for violating gambling laws and filed criminal charges aga … Read the full story at The Verge."
+    },
+    {
+     "t": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
+     "u": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
+     "n": 0,
+     "d": "As automakers rush to add AI features to their vehicles, Rivian is bringing in some of the industry's biggest names: OpenAI and Anthropic. The company announced today that it is integrating both AI labs' models - OpenAI's GPT-Live voice model and Anthropic's Claude - into its Rivian Intelligence software platform. Drivers will be able to speak naturally with Claude to handle productivity tasks and everyday errands, such as summarizing and sending work messages, adding groceries to a digital cart, or planning weekend activities. Meanwhile, Rivian's voice-activated assistant will use OpenAI's GPT-Live model for more fluid, conversational requ … Read the full story at The Verge."
+    },
+    {
+     "t": "The Verge’s guide to affordable holiday gifts under $25",
+     "u": "https://www.theverge.com/gadgets/1023735/best-gifts-under-25-2026",
+     "n": 0,
+     "d": "Gift-giving on a tight budget is tough, but constraints can also encourage some creative thinking. We thought for a long while (and asked other Verge staffers) about the best items out there, and we're pretty happy with what we came up with. For this list, we've rounded up a barrage of fun gadgets and stocking-stuffer specials. You'll find nostalgic ways to spruce up a room like Play-Doh's Blooms, fancy ways to jot down notes like the Pilot Kakuno fountain pen, and plenty of tech-forward extras like the Time Timer Mod. It's time to get creative with your budget buys, and this list can get you there. Lamicall magnetic cord o … Read the full story at The Verge."
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "ars",
+   "name": "Ars Technica",
+   "sub": "Latest",
+   "region": "os",
+   "home": "https://arstechnica.com/",
+   "unit": "",
+   "items": [
+    {
+     "t": "SCOTUS adopts broad definition of \"consumer,\" making it easier to sue video firms",
+     "u": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 20:25:04 +0000"
+    },
+    {
+     "t": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+     "u": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 19:50:20 +0000"
+    },
+    {
+     "t": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+     "u": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 19:24:38 +0000"
+    },
+    {
+     "t": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+     "u": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 19:11:57 +0000"
+    },
+    {
+     "t": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+     "u": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 17:57:19 +0000"
+    },
+    {
+     "t": "Chiding EPA, scientists say it’s clear climate change impacts health",
+     "u": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 15:13:00 +0000"
+    },
+    {
+     "t": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+     "u": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 14:58:49 +0000"
+    },
+    {
+     "t": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+     "u": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 12:00:04 +0000"
+    },
+    {
+     "t": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+     "u": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 23:27:28 +0000"
+    },
+    {
+     "t": "Outlook classic users will dodge a 2027 forced migration bullet",
+     "u": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 23:09:00 +0000"
+    },
+    {
+     "t": "US government loosens block on wind power approvals",
+     "u": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 20:14:43 +0000"
+    },
+    {
+     "t": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+     "u": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 20:04:38 +0000"
+    },
+    {
+     "t": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+     "u": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 19:53:50 +0000"
+    },
+    {
+     "t": "Microsoft president says AI models converse using \"language\" humans don't understand",
+     "u": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 19:44:47 +0000"
+    },
+    {
+     "t": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+     "u": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 19:22:29 +0000"
+    },
+    {
+     "t": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+     "u": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 17:53:05 +0000"
+    },
+    {
+     "t": "A tale of two production designs: Ramayana and Whalefall",
+     "u": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 17:42:47 +0000"
+    },
+    {
+     "t": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+     "u": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 17:23:27 +0000"
+    },
+    {
+     "t": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+     "u": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 17:14:00 +0000"
+    },
+    {
+     "t": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
+     "u": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+     "n": 0,
+     "d": "Tue, 08 Dec 2026 16:52:35 +0000"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "wired",
+   "name": "WIRED",
+   "sub": "Latest",
+   "region": "os",
+   "home": "https://www.wired.com/",
+   "unit": "",
+   "items": [
+    {
+     "t": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+     "u": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 19:45:00 +0000"
+    },
+    {
+     "t": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
+     "u": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 17:25:52 +0000"
+    },
+    {
+     "t": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+     "u": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 14:02:25 +0000"
+    },
+    {
+     "t": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
+     "u": "https://www.wired.com/review/amazon-bee-eclipse/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 14:00:00 +0000"
+    },
+    {
+     "t": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+     "u": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 13:00:00 +0000"
+    },
+    {
+     "t": "The Best Motorola Phones, From Signature 27 to Razr (2026)",
+     "u": "https://www.wired.com/story/best-motorola-phones/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 12:15:00 +0000"
+    },
+    {
+     "t": "He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter",
+     "u": "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 12:00:00 +0000"
+    },
+    {
+     "t": "New York Is Using AI to Clean Up ‘Policy Sludge’",
+     "u": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 12:00:00 +0000"
+    },
+    {
+     "t": "AirPods Pro 3 Are Still at Their Black Friday Price",
+     "u": "https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 11:45:00 +0000"
+    },
+    {
+     "t": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+     "u": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 11:45:00 +0000"
+    },
+    {
+     "t": "Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of",
+     "u": "https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 11:00:00 +0000"
+    },
+    {
+     "t": "Lectric Xpedition 2.0 Electric Cargo Bike Review: Unmatched Value",
+     "u": "https://www.wired.com/review/lectric-xpedition2/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 10:34:00 +0000"
+    },
+    {
+     "t": "Rover Promo Codes and Referral Deals for December 2026",
+     "u": "https://www.wired.com/story/rover-promo-code/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 06:00:00 +0000"
+    },
+    {
+     "t": "Walmart Promo Codes: 20% Off for December 2026",
+     "u": "https://www.wired.com/story/top-walmart-promo-codes/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 06:00:00 +0000"
+    },
+    {
+     "t": "Udemy Coupon Codes: 20% Off December 2026",
+     "u": "https://www.wired.com/story/udemy-promo-code/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 06:00:00 +0000"
+    },
+    {
+     "t": "Instacart Promo Code: $15 Off | December 2026",
+     "u": "https://www.wired.com/story/instacart-promo/code/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 06:00:00 +0000"
+    },
+    {
+     "t": "Expedia Coupons: 50% Off",
+     "u": "https://www.wired.com/story/expedia-coupon/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 06:00:00 +0000"
+    },
+    {
+     "t": "Best Buy Discount Codes: 60% Off",
+     "u": "https://www.wired.com/story/best-buy-discount-code/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 06:00:00 +0000"
+    },
+    {
+     "t": "HP Coupon Codes and Deals December 2026",
+     "u": "https://www.wired.com/story/hp-coupon-code/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 06:00:00 +0000"
+    },
+    {
+     "t": "Whoop Promo Codes: 20% Off This December 2026",
+     "u": "https://www.wired.com/story/whoop-promo-code/",
+     "n": 0,
+     "d": "Wed, 09 Dec 2026 06:00:00 +0000"
+    }
+   ],
+   "stale": false
+  }
+ ]
+}
